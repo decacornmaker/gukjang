@@ -1,5 +1,544 @@
 [
   {
+    "id": "40f602aa7a3a4ae0",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 택시 호출 증가율, 부산이 가장 높았다 - 부산일보",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGUXpmbjY3b296S0ozb1VmOGMxX3JPR2E2cmlvMXJNUTM1UkFWZ3hObWFGUng3SjJ6M1dDcDFlSHBkV2dVWmF1eU5DMktxOUlhUmhYUEMwZGt1Zm1UbkdKZC1iQU5SQWlUcXY4VXBfQjBndll3",
+    "source": "부산일보",
+    "publishedAt": "2026-12-08T09:10:03+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객 택시 호출 증가율, 부산이 가장 높았다&nbsp;&nbsp;부산일보",
+    "collectedAt": "2026-12-08T09:20:46.020906+00:00"
+  },
+  {
+    "id": "d2ad59f44860a804",
+    "keyword": "외국인 관광객",
+    "title": "中, '무비자' 관광 문 활짝…'이미지 세탁' 노리나 - 마켓인",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PVkpLaG1UcFpIbHU2S0NxMTl0aldhcngtMGFJTW96OHFNVFUxQTJrUEQwSVY3SXNTZkhnZllBTGM5eXR6aU96bDJKTmhtNmNUb1o1ZGNuYzNvUGppRXNOTTh0bjNFeUR6VE1abkpRS2tyWlk",
+    "source": "마켓인",
+    "publishedAt": "2026-12-08T08:18:30+00:00",
+    "date": "2026-12-08",
+    "snippet": "中, '무비자' 관광 문 활짝…'이미지 세탁' 노리나&nbsp;&nbsp;마켓인",
+    "collectedAt": "2026-12-08T09:20:46.023103+00:00"
+  },
+  {
+    "id": "f8159809ed08ccc8",
+    "keyword": "롯데관광개발",
+    "title": "제주 드림타워, 상하이 레스토랑 ‘블루 드래곤’서 양청호 털게 프로모션 개최 - 스페셜타임스",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yR3hDTUhLcWJ2SzlWa1hMLUtWZi1KVFlPZXhsa1c0WHRuRnZ0aVhyWDRDUDF0dG96TkxmaGtMZnNidTVYbkwxcklqcHNXOXJXNDZtU1FITTl5Y1AtWHdJc2NWRkhWaEJ6NjNMU2dYYi02UQ",
+    "source": "스페셜타임스",
+    "publishedAt": "2026-12-08T08:14:01+00:00",
+    "date": "2026-12-08",
+    "snippet": "제주 드림타워, 상하이 레스토랑 ‘블루 드래곤’서 양청호 털게 프로모션 개최&nbsp;&nbsp;스페셜타임스",
+    "collectedAt": "2026-12-08T09:20:44.962592+00:00"
+  },
+  {
+    "id": "c3f589ad4f1368b4",
+    "keyword": "외국인 관광객",
+    "title": "외국인 택시 호출에서 서울 비중 줄고 부산은 두 배 넘게 증가, 서울 안에서는 성수·광장시장으로 - 플래텀(Platum)",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BWU9ueElrRG9mcmNsODJ2OVpDb1JVRGxHNVZWRkl0QlFKQ05HWnA1NU56V05uNk53MUlkclhwaVVuUkhuXzVzQg",
+    "source": "플래텀(Platum)",
+    "publishedAt": "2026-12-08T08:04:56+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 택시 호출에서 서울 비중 줄고 부산은 두 배 넘게 증가, 서울 안에서는 성수·광장시장으로&nbsp;&nbsp;플래텀(Platum)",
+    "collectedAt": "2026-12-08T09:20:46.023016+00:00"
+  },
+  {
+    "id": "e98f89191881e76c",
+    "keyword": "롯데관광개발",
+    "title": "제주 38층서 맛보는 中 ‘양청호 활털게’…제주 드림타워, 털게 프로모션 - 마이데일리",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCNzh2UkJSLXN2SlBNZ2xtTVRSS2VTcDVEazEzcHlFNUt2S08xYkdfSWlieW1LdG9jSVZLbGh5QWZtckZqVDJsa0lqNkl4SE9MU0NKY1JURmMzLUVXNlJnbA",
+    "source": "마이데일리",
+    "publishedAt": "2026-12-08T07:58:30+00:00",
+    "date": "2026-12-08",
+    "snippet": "제주 38층서 맛보는 中 ‘양청호 활털게’…제주 드림타워, 털게 프로모션&nbsp;&nbsp;마이데일리",
+    "collectedAt": "2026-12-08T09:20:44.963321+00:00"
+  },
+  {
+    "id": "d1eee2393a0eb718",
+    "keyword": "외국인 관광객",
+    "title": "해운대구새마을회, 외국인 관광객과 함께하는 김장 체험 - 국제신문",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkNGeldPVkxiQkFDcm1vcGM3N1o4NWZGckUtMWhYWEx3c21VU05vUGdIc0VoS2FGUXhrMVBlRk1MV3dkTTFHX05tNjBpLS1td2Q1Q2xUTUpjSjVqVld1aHVwLVBJMldjYlRuSHhfUEs4NUh4WndseWJ2dDBMUHdhbkhqXzg1UVFWRWpWOWpn",
+    "source": "국제신문",
+    "publishedAt": "2026-12-08T07:56:00+00:00",
+    "date": "2026-12-08",
+    "snippet": "해운대구새마을회, 외국인 관광객과 함께하는 김장 체험&nbsp;&nbsp;국제신문",
+    "collectedAt": "2026-12-08T09:20:46.020274+00:00"
+  },
+  {
+    "id": "9a2a9fcdb5667309",
+    "keyword": "외국인 관광객",
+    "title": "GKL, 벡스코와 맞손…외국인 마이스 관광객 잡는다 - 한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RNTExYmw1d25aVW5UcnB1ZG9XRFhPUVlYLUJvQTBDQWVRU2RWOWwtWE5vMkFacVdOSzVSRWEyeWExWWhqRlVGZk5XVXJreXFiSmJkNGpyY3k4Zw",
+    "source": "한국경제",
+    "publishedAt": "2026-12-08T07:47:24+00:00",
+    "date": "2026-12-08",
+    "snippet": "GKL, 벡스코와 맞손…외국인 마이스 관광객 잡는다&nbsp;&nbsp;한국경제",
+    "collectedAt": "2026-12-08T09:20:46.021198+00:00"
+  },
+  {
+    "id": "b54905a7923dc9cd",
+    "keyword": "외국인 관광객",
+    "title": "그랜드코리아레저·벡스코 맞손… 외국인 마이스 관광객 체류 확대 추진 - 부산일보",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kcy1aeXVoODRRZTEzVVJmZUhXSDN5V0lqVG1vOWRjMkNmRVhMdE1tMFlSbC1ObTk0Mk1rUFNWX3lDckdkSmJpVG4yVjNyS0VFYW5LUExVS2JBYmtrMzRuTVlyWHMwWjdpVkUzSFVaVTVFRlhF",
+    "source": "부산일보",
+    "publishedAt": "2026-12-08T07:37:18+00:00",
+    "date": "2026-12-08",
+    "snippet": "그랜드코리아레저·벡스코 맞손… 외국인 마이스 관광객 체류 확대 추진&nbsp;&nbsp;부산일보",
+    "collectedAt": "2026-12-08T09:20:46.022024+00:00"
+  },
+  {
+    "id": "c2644e252e07d27b",
+    "keyword": "외국인 관광객",
+    "title": "무신사 티셔츠에 스팸·새우깡·배스킨라빈스 아이스크림이? - 조선일보",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX05LOVo0S2tvNlZWWWRFcnFlTldWUUQxVS1kNy1oVXh1aVpLQzRjaEYzZ05kWEFrRDZUZFhlMnFaU3dQNmVGX1NUdjRPU0J1NEg1bXQ5azdNMUg5YTZjQ3RHbVZIUXJpVG5mMFBNMTc4YXRoMzRpSzdqdVZlM3VKNU9BVVlqVWxNMjh2dHg0R3ZIV011",
+    "source": "조선일보",
+    "publishedAt": "2026-12-08T07:37:00+00:00",
+    "date": "2026-12-08",
+    "snippet": "무신사 티셔츠에 스팸·새우깡·배스킨라빈스 아이스크림이?&nbsp;&nbsp;조선일보",
+    "collectedAt": "2026-12-08T09:20:46.022646+00:00"
+  },
+  {
+    "id": "88d0be7aa6f0e78c",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 2천만 시대...\"서울 넘어 지역으로\" - YTN 사이언스",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGpFT2RXeG1ISEhkS1hvZ2JHZE05aHlXMkJjNnkxZHlrLUh6ZlZXSGpXa09GbnNQMUVsZFVTaHMzVVVha1JIWkhLUmxCUVBSWkhxbFJJOEJacjZiTnhlV243RENCZlBDdnJWSkFGWndrX1A5azNHQnBQZkYxMzR3NnFPTktqaDNOUUptQg",
+    "source": "YTN 사이언스",
+    "publishedAt": "2026-12-08T07:04:21+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객 2천만 시대...\"서울 넘어 지역으로\"&nbsp;&nbsp;YTN 사이언스",
+    "collectedAt": "2026-12-08T09:20:46.020153+00:00"
+  },
+  {
+    "id": "9058977c167ecd48",
+    "keyword": "외국인 관광객",
+    "title": "카카오T로 본 외국인 관광객 이동…부산 택시 호출 116% 급증 - 매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Lbm1Yek5FUUVuUmxGMGh4aVM5SVNjc3FQVlRfWE9aRmpuSW1hYUFfV2h0b1dwX01zTndMQXpDVjR1RlNSSmN4Ym1maUZha1FoTGdsZ3lwVVFwWnlFWlJlVGw1VXg",
+    "source": "매일일보",
+    "publishedAt": "2026-12-08T07:03:27+00:00",
+    "date": "2026-12-08",
+    "snippet": "카카오T로 본 외국인 관광객 이동…부산 택시 호출 116% 급증&nbsp;&nbsp;매일일보",
+    "collectedAt": "2026-12-08T09:20:46.021018+00:00"
+  },
+  {
+    "id": "4ca8bdae98ef5a2a",
+    "keyword": "외국인 관광객",
+    "title": "GKL·벡스코, 외국인 마이스 관광객 유치 위해 '맞손' - 파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BS0Z6QWRINnZPOXBaTTUwRTdYSWlnSk5yQjMxQU1WaEQtdDJZZy1EX3JfWWdSRUxJcnlSRUhkc2JmMG1xV3VvRXA0UzgxYk5KSXhtdUlKTzFVUQ",
+    "source": "파이낸셜뉴스",
+    "publishedAt": "2026-12-08T06:31:10+00:00",
+    "date": "2026-12-08",
+    "snippet": "GKL·벡스코, 외국인 마이스 관광객 유치 위해 '맞손'&nbsp;&nbsp;파이낸셜뉴스",
+    "collectedAt": "2026-12-08T09:20:46.022469+00:00"
+  },
+  {
+    "id": "eab17de6105f1f7e",
+    "keyword": "롯데관광개발",
+    "title": "그랜드하얏트제주 '블루드래곤',양청호 털게 프로모션 진행 - 스타뉴스",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GYW9WVXpLcVJmRXZpeVdRbWlVMW5CWGpQNWpIWjNMSUUxYUktNHd0LVRfOVRrMWFBSmVsbnByeFdYUWJza0lXNlFLUjdjTkpqVnZ1WFhOQ0xSMEJPelhoRWszaGFnQkVPeEY4Zm1oT01SUHk2eW5qQTFwYm1uYlk",
+    "source": "스타뉴스",
+    "publishedAt": "2026-12-08T06:14:54+00:00",
+    "date": "2026-12-08",
+    "snippet": "그랜드하얏트제주 '블루드래곤',양청호 털게 프로모션 진행&nbsp;&nbsp;스타뉴스",
+    "collectedAt": "2026-12-08T09:20:44.963225+00:00"
+  },
+  {
+    "id": "40d39ff194dd0830",
+    "keyword": "중일갈등",
+    "title": "日간사이 재계 대표단 80명 방중…중일 갈등 속 경제협력 모색 - 뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOUpYcEFEZk1CUS1vNXNFY1h0b05VSzFwMzZhMmVpTV9oYzJiM0hROG5TWDl6NDRCanh5YUdaRktsZHJfNk5lR204TGh2SFVGTEdGQ1ZNa3k2SjVxaWc",
+    "source": "뉴스1",
+    "publishedAt": "2026-12-08T06:11:02+00:00",
+    "date": "2026-12-08",
+    "snippet": "日간사이 재계 대표단 80명 방중…중일 갈등 속 경제협력 모색&nbsp;&nbsp;뉴스1",
+    "collectedAt": "2026-12-08T09:20:44.521203+00:00"
+  },
+  {
+    "id": "ddbe1dd1aebadbf5",
+    "keyword": "외국인 관광객",
+    "title": "'외국인 관광객 1500만' 서울 숙박시설 90%에 스프링클러 없다 - 머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CcTlmVmtPa2RfUngzcVNiM0FpTk42U2JON3hMUElEY005NGotZTdyOUpwLTNkNHV5dGZEaW40Q1hDU0JBbGdWMnlTbDI4am0xN1RSdmdBel9vWk5NR05sT3JSMEZuNEN6a0HSAW9BVV95cUxPZ2N3eldLQkYwRVp1emZxNHA3UGpFM3ExS1FxQnEyN3lOV1pKa0EtTWFSM2RkbDF1aW52UjFRNTQzVGIyRUVaRFdHcjlsazlHcWlMSWN0dm01VFZaR1hKMkQ1eFZjNEhTUUJvaWJiZEE",
+    "source": "머니투데이",
+    "publishedAt": "2026-12-08T05:45:00+00:00",
+    "date": "2026-12-08",
+    "snippet": "'외국인 관광객 1500만' 서울 숙박시설 90%에 스프링클러 없다&nbsp;&nbsp;머니투데이",
+    "collectedAt": "2026-12-08T09:20:46.021471+00:00"
+  },
+  {
+    "id": "13feae7c210a605b",
+    "keyword": "외국인 관광객",
+    "title": "[K-뷰티/유통] 메디큐브, 외국인 약국 쇼핑 수요 급증에 전국 100여 곳으로 유통망 확대 - 굿모닝베트남미디어",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04YTdid0FkZUVfdUFMbVdRWHJ5Zk1nWGxhaGx1X2NyWk1mQ0p4SDM1OXBJeHlRWkttMWJOYnBIMGFyZjRucFlrT0FjbWE1MXRBNURYZm9XT0FTZ3FyYlk4SzFWUi1Ka1pSNkFQa2psaW8",
+    "source": "굿모닝베트남미디어",
+    "publishedAt": "2026-12-08T05:30:31+00:00",
+    "date": "2026-12-08",
+    "snippet": "[K-뷰티/유통] 메디큐브, 외국인 약국 쇼핑 수요 급증에 전국 100여 곳으로 유통망 확대&nbsp;&nbsp;굿모닝베트남미디어",
+    "collectedAt": "2026-12-08T09:20:46.023455+00:00"
+  },
+  {
+    "id": "eb0ef53827058e5e",
+    "keyword": "외국인 관광객",
+    "title": "해운대구새마을회, '외국인 관광객과 함께하는 김장 체험' 개최 - 파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlNk40V1hIMy01bFZuVXJxVlZIdTBpYVFUbkxTWVlCYWlKZ2tLQXdaMmE5RHZHV1FCSThSRVZnUGhpTUU0bl9YZ1VNVFU1MzV3cndrNzV5a3hjUQ",
+    "source": "파이낸셜뉴스",
+    "publishedAt": "2026-12-08T05:08:01+00:00",
+    "date": "2026-12-08",
+    "snippet": "해운대구새마을회, '외국인 관광객과 함께하는 김장 체험' 개최&nbsp;&nbsp;파이낸셜뉴스",
+    "collectedAt": "2026-12-08T09:20:46.020382+00:00"
+  },
+  {
+    "id": "273d81ffed585d25",
+    "keyword": "카지노 사업",
+    "title": "안에선 규제·밖에선 생존 경쟁…‘삼중고’ 내몰린 한국 카지노산업 - 핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15WGlaa0ZzRjBtZVBOOEQ0WnN5SkxLbnR1cGVVQVM3d2NHRkFpSHlBNDlQYW5WdzUyaGVxYlhyajQtaTg5WXNacWJ4NTM1QjE3YzNneTVtWk5iMWNLcjlYdUVlbGRONGZMRzNGcjMzZ05rYm9XSTAw0gF3QVVfeXFMTXlYaVprRnNGMG1lUE44RDRac3lKTEtudHVwZVVBUzd3Y0dGQWlIeUE0OVBhblZ3NTJoZXFiWHJqNC1pODlZc1pxYng1MzVCMTdjM2d5NW1aTmIxY0tyOVh1RWVsZE40ZkxHM0ZyMzNnTmtib1dJMDA",
+    "source": "핀포인트뉴스",
+    "publishedAt": "2026-12-08T05:05:27+00:00",
+    "date": "2026-12-08",
+    "snippet": "안에선 규제·밖에선 생존 경쟁…‘삼중고’ 내몰린 한국 카지노산업&nbsp;&nbsp;핀포인트뉴스",
+    "collectedAt": "2026-12-08T09:20:45.429992+00:00"
+  },
+  {
+    "id": "9a66cb96ffaaa785",
+    "keyword": "롯데관광개발",
+    "title": "[잘먹잘살+]쿠팡·신세계百·롯데관광개발·아모레퍼시픽·현대홈쇼핑·우아한형제들·코웨이·GS25·골든블루·CJ제일제당·동서식품·BBQ·이마트24·G마켓·풀무원·롯데홈쇼핑 - 비즈니스플러스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hQzlCM1Jsa01ZYlVBc1BBcW1XRDJPQU4tMlJzLVRtOHZISTgzQTlHUGhiTmp3WThWVUhGejlUbWZIaHJPRXkza21CbUZITXJlaXNFSWVUQmdybXFMaEl2aHFDMWlSVGk3aWpxSXZRZw",
+    "source": "비즈니스플러스",
+    "publishedAt": "2026-12-08T05:03:35+00:00",
+    "date": "2026-12-08",
+    "snippet": "[잘먹잘살+]쿠팡·신세계百·롯데관광개발·아모레퍼시픽·현대홈쇼핑·우아한형제들·코웨이·GS25·골든블루·CJ제일제당·동서식품·BBQ·이마트24·G마켓·풀무원·롯데홈쇼핑&nbsp;&nbsp;비즈니스플러스",
+    "collectedAt": "2026-12-08T09:20:44.962929+00:00"
+  },
+  {
+    "id": "c400044f1d6142eb",
+    "keyword": "외국인 관광객",
+    "title": "북촌은 외국인, 서촌은 내국인…‘맛집’에서 ‘쇼핑’ 중심으로 변신 - 마켓인",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TQWxxZE9jdTZUekw5a2J4QzQtU1NvWXppQzdvbmJET1c5Vm9wSVJmTHJCbmZVX3EtZkItYkFfUlVvNmtxN3ZZc2tDMDNveGdBRGhOUm1xeElfcDBLbXlTLVBkMjlKaHVmSVFJN29Neno3bzA",
+    "source": "마켓인",
+    "publishedAt": "2026-12-08T05:00:35+00:00",
+    "date": "2026-12-08",
+    "snippet": "북촌은 외국인, 서촌은 내국인…‘맛집’에서 ‘쇼핑’ 중심으로 변신&nbsp;&nbsp;마켓인",
+    "collectedAt": "2026-12-08T09:20:46.022558+00:00"
+  },
+  {
+    "id": "e72099e4f8aee8d6",
+    "keyword": "롯데관광개발",
+    "title": "\"中 상하이 안 가도 된다\"…제주 드림타워, '양청호 털게' 한 상 - 신아일보",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fSDZ6NWV2Y1RDSWhVb29mbE1YSElpNnFkaHdoSTRac1g3VmpTTmFmZ0xxOUN3eks5NUJ0RndFN3lKOXdXVmU3WlJPb2xjTUZnMnBKdUkyRlo5ZG1OUVRBR1lEWlFVRS1TdXNmSjdpUnM",
+    "source": "신아일보",
+    "publishedAt": "2026-12-08T04:56:53+00:00",
+    "date": "2026-12-08",
+    "snippet": "\"中 상하이 안 가도 된다\"…제주 드림타워, '양청호 털게' 한 상&nbsp;&nbsp;신아일보",
+    "collectedAt": "2026-12-08T09:20:44.962703+00:00"
+  },
+  {
+    "id": "c04794b997ee4cec",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 2000만 시대…서울 성수·광장시장 뜨고 부산 택시 호출 115.8% 급증 - 서울뉴스통신",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BWC1FcXpkNDFaZ0RIMzRHTFYyVFN2ZndzYmR4Ul9FN2M1cEJ1QldMSVVxdERrM2hHT1E2bnAxOV80N2RlY1ZaR2l3SFlOcXVGWkJKMnJXMnBFMDN3anpzSTA2R21CVklwNkJz",
+    "source": "서울뉴스통신",
+    "publishedAt": "2026-12-08T04:55:28+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객 2000만 시대…서울 성수·광장시장 뜨고 부산 택시 호출 115.8% 급증&nbsp;&nbsp;서울뉴스통신",
+    "collectedAt": "2026-12-08T09:20:46.021742+00:00"
+  },
+  {
+    "id": "10e63e22c2859c35",
+    "keyword": "외국인 관광객",
+    "title": "수원시, ‘글로벌 관광도시’ 발전 가능성 확인했다! - 세계환경신문",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WRTJ5UFFJS2hCLWJac19zdFFCZElfVFptZVIzdTZicERNMVp0WVE3NEZzY29lbTdkdzA0UkJCQmJ0TDRsekt5OS1tZEhldGh6NHhDMFl0TG5ncTVRS0Fr",
+    "source": "세계환경신문",
+    "publishedAt": "2026-12-08T04:49:49+00:00",
+    "date": "2026-12-08",
+    "snippet": "수원시, ‘글로벌 관광도시’ 발전 가능성 확인했다!&nbsp;&nbsp;세계환경신문",
+    "collectedAt": "2026-12-08T09:20:46.023365+00:00"
+  },
+  {
+    "id": "9eff58a5615f00b3",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 제주 드림타워서 중국 ‘양청호 털게’ 시즌 한정 메뉴 선보여 - 이코노뉴스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CWDR2aGNUOGk5cUoxTjVRWkJxOW8yUm9LdzJ0OFBpWHp4QUV6LWRKWWRjbmJFN3FwcFNYOS1FY09taWJmWGJXWllTQlJRbXFjYkRicHNBRnl6NUNjRzRXU2w1c3M0bnBuWl81YWhRMA",
+    "source": "이코노뉴스",
+    "publishedAt": "2026-12-08T04:21:26+00:00",
+    "date": "2026-12-08",
+    "snippet": "롯데관광개발, 제주 드림타워서 중국 ‘양청호 털게’ 시즌 한정 메뉴 선보여&nbsp;&nbsp;이코노뉴스",
+    "collectedAt": "2026-12-08T09:20:44.962196+00:00"
+  },
+  {
+    "id": "8c859ce42c0be485",
+    "keyword": "롯데관광개발",
+    "title": "[민주 라이프] 윤선생·트리니티항공·롯데관광개발 - 민주신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HXzhHT2t3ZWhNa0ZrWUtzeUJTV3JZeTF4WEZodzFOVGJTZm1wdGdYc09KdmZsRFJFckNIV01vVEVGZDEzRTdHWjY0c3BiRy1BT2YwbGEwcTRLNldZc09fN21ua0JIMHFQ0gFrQVVfeXFMTzduMDFna0JsVG5FdVU2SkFyOHdNSHBXUVRiT2x3OHNudEhhc1RhN21uZnZndHZzeG1zbHFKeW5sVDZaLUNkVDE0bFhicWgxbGhLX2ZBRW1UUUFkaUNaVlNZdnJ5dV9nNC14REU",
+    "source": "민주신문",
+    "publishedAt": "2026-12-08T04:16:02+00:00",
+    "date": "2026-12-08",
+    "snippet": "[민주 라이프] 윤선생·트리니티항공·롯데관광개발&nbsp;&nbsp;민주신문",
+    "collectedAt": "2026-12-08T09:20:44.962473+00:00"
+  },
+  {
+    "id": "2ef6677933a27b31",
+    "keyword": "외국인 관광객",
+    "title": "코리아넷뉴스 - 정부, 지역관광 활성화로 방한 관광객 3000만 시대 앞당긴다 - 문화체육관광부 한국문화원",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOXlkVlExZXl0ekZnakhOMGFKM0RmRi0xcEU5bW1GeEQ4cWNPQzBXc3J6ZmRwclZTRV96UzRrdDQxdk9IaXljZXVTclBraEphUEY1dVVHcWhrOU9Rb2d6NEVWS3lNRWJseU1aMzFneFRZYjVqWmIwb0FWbXJoa1pfVnBVRlF3dFF5Q0xyaXdpS25KWEs4dU9mYjE1Nmo4cHVPNlpHNXlSTXM5T2FlSEdQYk5lZ2h4dVdEa3ZqRktKRnY4d1ctS1pwOG5Yb01SQkpybVQwV2Nzd1ljcHhIYU0wSGhtSDk4MGtNUl9jMk5WdERKXzRUZ1E",
+    "source": "문화체육관광부 한국문화원",
+    "publishedAt": "2026-12-08T04:01:11+00:00",
+    "date": "2026-12-08",
+    "snippet": "코리아넷뉴스 - 정부, 지역관광 활성화로 방한 관광객 3000만 시대 앞당긴다&nbsp;&nbsp;문화체육관광부 한국문화원",
+    "collectedAt": "2026-12-08T09:20:46.021935+00:00"
+  },
+  {
+    "id": "c82fbaf9d312c64e",
+    "keyword": "외국인 관광객",
+    "title": "코리아넷뉴스 - [2026 결산] ④ 전세계를 매혹시킨 한국문화···관광객 2000만 시대를 열다 - 문화체육관광부 한국문화원",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVzl1cUk2Y1BsQVZka3ZPRTUzTjZIQUFBVm0yRDBfOGxsZTM1czlhMEpRMjB4YXVvTFd4VVZQT1AwSm42S0gzc1NaV0dEZENCS253ZHhOQXF5VHNpLWUzOU5tNnhtV1l6N29Eclo4eVJJQUhLN1YyX0FUYWJHTUVBSTJCMENUcHlyM1JPZGtuczNLZ3JYODZBSldqTERvaU4tMXFBajVxN3pfaW5pRWhvMWFNSjVmaUdmWUxUZlVoRHVBY1lDM2xudVZEXzN2YjBKSXJuMnd0a0p6NDVLNERGQ2NtNmRtVTZUWlduRDI0UkJoSUszNWc",
+    "source": "문화체육관광부 한국문화원",
+    "publishedAt": "2026-12-08T04:01:04+00:00",
+    "date": "2026-12-08",
+    "snippet": "코리아넷뉴스 - [2026 결산] ④ 전세계를 매혹시킨 한국문화···관광객 2000만 시대를 열다&nbsp;&nbsp;문화체육관광부 한국문화원",
+    "collectedAt": "2026-12-08T09:20:46.022737+00:00"
+  },
+  {
+    "id": "a67bf302cfa92192",
+    "keyword": "외국인 관광객",
+    "title": "카카오모빌리티, 외국인 관광객 2000만 시대 이동 패턴 분석 - 워크투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44cUYxeVk0eDFSNHN2aGRrRGNRcXBlUEFYVkEzUE9JUE5fMFkyMy1HRkJoSUtadHNUbm9HNHh5OUNpUXJHZTJ0OU1SZkU2c1JvZFhsV0tyMl9ZZkVvT0NQTWN3TWVRaHo4UFZVeQ",
+    "source": "워크투데이",
+    "publishedAt": "2026-12-08T03:53:53+00:00",
+    "date": "2026-12-08",
+    "snippet": "카카오모빌리티, 외국인 관광객 2000만 시대 이동 패턴 분석&nbsp;&nbsp;워크투데이",
+    "collectedAt": "2026-12-08T09:20:46.021654+00:00"
+  },
+  {
+    "id": "a23704dc9e91bde3",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 2000만 시대⋯부산서 카카오T 택시 호출 2배 급증 - 아이뉴스24",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UZDBPVDZlOU04LUNSU3F5Tk90dW5tdFRQcFg5QWFwOGRyTzdXZHlEREN3VTZvSkVQYk51dUZMejhnWURKZWlOWlI2Zw",
+    "source": "아이뉴스24",
+    "publishedAt": "2026-12-08T03:41:20+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객 2000만 시대⋯부산서 카카오T 택시 호출 2배 급증&nbsp;&nbsp;아이뉴스24",
+    "collectedAt": "2026-12-08T09:20:46.021380+00:00"
+  },
+  {
+    "id": "85ef915ef0333bf6",
+    "keyword": "외국인 관광객",
+    "title": "해운대구새마을회, 외국인 관광객과 김장 체험 행사 - 국제뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uQVJVdzVPc1VzSFFxQjNBSkEtNno4ZzQzOHhCVGdzQmVEZVpObUtGUFFUYnMtSXJvbDlxdXo0MzE0TmFib21vZWZHVHF1VnFRQVd2NHVkTzNnLWF4LUZvTURmM2xMM2hlVkNLUEJ3",
+    "source": "국제뉴스",
+    "publishedAt": "2026-12-08T02:23:35+00:00",
+    "date": "2026-12-08",
+    "snippet": "해운대구새마을회, 외국인 관광객과 김장 체험 행사&nbsp;&nbsp;국제뉴스",
+    "collectedAt": "2026-12-08T09:20:46.020483+00:00"
+  },
+  {
+    "id": "da92d19f57bfac74",
+    "keyword": "외국인 관광객",
+    "title": "에이피알 메디큐브, 약국 유통망 확대… \"외국인 관광객 접점 강화\" - 보건신문",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jUTlVU0xfZ1BJVndBcy1DamNWb2UzaFpzdWlxajJKNXFEQjd1dVp4bkJUSDZaZGl4emRUSWF5STNwWGR3c1c1bTlMM0wyR2tYUmRvclNhVUdlczRRLXlEWDIyNkY",
+    "source": "보건신문",
+    "publishedAt": "2026-12-08T02:02:01+00:00",
+    "date": "2026-12-08",
+    "snippet": "에이피알 메디큐브, 약국 유통망 확대… \"외국인 관광객 접점 강화\"&nbsp;&nbsp;보건신문",
+    "collectedAt": "2026-12-08T09:20:46.021843+00:00"
+  },
+  {
+    "id": "aebf6d314469c875",
+    "keyword": "롯데관광개발",
+    "title": "제주 드림타워, 상하이 전문 레스토랑서 털게 프로모션 선봬 - 뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FclRRT0xNUFRiQTM4Vmc2anJyWG5UUEloQnd1NVVWLUpEMkJWclRaclRXbmxvOXdHWExoY292am0wd1hFQ01HZ0l3dEZ0SVplUm96a3Q2R1BwdWpVTGNYVdIBeEFVX3lxTE5TWEZ4UnNzR2lrRWpUME9vRjdPUjctYXNEc0JFNG1lMHlGZEJGN3dvSTdSZXUyS3IzOWxBd0VxZW42a2ZnQ1NweXdWaXVKXzhrbzFGLTdtWnREZmRSM1REWHJwQ0UxZTNlUE1MN291RktzNTlxcnFfWA",
+    "source": "뉴시스",
+    "publishedAt": "2026-12-08T01:55:49+00:00",
+    "date": "2026-12-08",
+    "snippet": "제주 드림타워, 상하이 전문 레스토랑서 털게 프로모션 선봬&nbsp;&nbsp;뉴시스",
+    "collectedAt": "2026-12-08T09:20:44.963032+00:00"
+  },
+  {
+    "id": "c5caeadf4168ab93",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 서울 밖으로…부산 택시 호출 116% 급증 - 인사이트코리아",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14TnJQcWdSaDBETXVZVWdneFVucUhtTV9CblZpbkRid1pWOUJUSTdQV2ItVGJJbTVLM1dtTTVoM2h0YVEtMzU5OWN0ZS1MZnp3V3IyOW5WZDFzeTZMYWVjdXhuZVBvX3R4MjJzZDNyQklWc2_SAXdBVV95cUxOb2JYT3lzQVdSQmMwT0owNHp0dkxYZ01wTnZQNjFzYkJuS05hVTc2TWQyTlR1cEgtc216X2lsMm9fTjhGZERaeS1rS3NhS2haV0FWemV3LXNpVnhYTXhuUVN4R2FVT3kyaW81eTJTNWFEMFc2LTVmZw",
+    "source": "인사이트코리아",
+    "publishedAt": "2026-12-08T01:46:41+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객 서울 밖으로…부산 택시 호출 116% 급증&nbsp;&nbsp;인사이트코리아",
+    "collectedAt": "2026-12-08T09:20:46.022380+00:00"
+  },
+  {
+    "id": "cb7ef46be08bf281",
+    "keyword": "외국인 관광객",
+    "title": "“이젠 서울 밖으로”...외국인 관광객 부산 택시 호출 2배 늘어 - 매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50cFdLNEh4WlA3MmVtVHZqNDd6TkVNdno1YVFpbmRWclM1S0FiWkJzNDlDajE5b0hSay1zX3V6RzE3bkJrb1FValJveTQ3dw",
+    "source": "매일경제",
+    "publishedAt": "2026-12-08T01:06:43+00:00",
+    "date": "2026-12-08",
+    "snippet": "“이젠 서울 밖으로”...외국인 관광객 부산 택시 호출 2배 늘어&nbsp;&nbsp;매일경제",
+    "collectedAt": "2026-12-08T09:20:46.022291+00:00"
+  },
+  {
+    "id": "8be6ac40ad915ca2",
+    "keyword": "외국인 관광객",
+    "title": "카카오모빌리티, ‘외국인 택시 이동’ 모빌리티 리포트 공개… 로컬·광역 확산 뚜렷 - 인포스탁데일리",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kNmRWZkZ1Z2h5ZENmQ1VJOUlZVDdwdVpMZUtmOU9wTnRoeTlSMFNFcHRxNHJiN3FUZXdlUUtnemJOMVdlaEgxdzhicHVGbDlDU3JTSjVXZk5FU3Rqdng4WDMzc3pLek1zT1cxd1RsWHVyOTlVb3c",
+    "source": "인포스탁데일리",
+    "publishedAt": "2026-12-08T01:02:41+00:00",
+    "date": "2026-12-08",
+    "snippet": "카카오모빌리티, ‘외국인 택시 이동’ 모빌리티 리포트 공개… 로컬·광역 확산 뚜렷&nbsp;&nbsp;인포스탁데일리",
+    "collectedAt": "2026-12-08T09:20:46.022839+00:00"
+  },
+  {
+    "id": "2955f9c2476cbfa1",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 제주 드림타워서 양청호 털게 프로모션…메뉴 11종 - 뉴스퀘스트",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fanYzWExqSHJSNUVFTEhxZ0ZFYnFiTGREYVgxS2NOWWNDQzdCaXdLV1JKaDgydFcyXzJ1Tmw3SUNPcHJEZl9MeHcyS3UwQWVJU3dkT3kwa3V1d3FsS08yRlpnbmJGano1Q1N3UjJUYw",
+    "source": "뉴스퀘스트",
+    "publishedAt": "2026-12-08T01:00:11+00:00",
+    "date": "2026-12-08",
+    "snippet": "롯데관광개발, 제주 드림타워서 양청호 털게 프로모션…메뉴 11종&nbsp;&nbsp;뉴스퀘스트",
+    "collectedAt": "2026-12-08T09:20:44.962332+00:00"
+  },
+  {
+    "id": "852034e5c9d161e5",
+    "keyword": "외국인 관광객",
+    "title": "[포커스 인 수원] 관광객 부르는 축제…수원, 세계인이 찾는 관광도시로 - 경기신문",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jSm1pb243eF94R19Ybl8za2dsV1JySTlNUnlrU2RJeXAySUdSdGtCX0xSUDhoaXZtd3M5ZGhvQTBKSW85NTJPOXZCc2xzYWcySElhR2VEclVFa3RqWUxSRkln",
+    "source": "경기신문",
+    "publishedAt": "2026-12-08T00:50:20+00:00",
+    "date": "2026-12-08",
+    "snippet": "[포커스 인 수원] 관광객 부르는 축제…수원, 세계인이 찾는 관광도시로&nbsp;&nbsp;경기신문",
+    "collectedAt": "2026-12-08T09:20:46.023191+00:00"
+  },
+  {
+    "id": "d2261fca6c34df57",
+    "keyword": "롯데관광개발",
+    "title": "중국 양청호 털게 항공 직송…제주 드림타워서 상하이 미식 - 핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUWGgyRS0tUTJXdHplR0g4Ujh1ekxfZUh4TTFoMVJlWVpsU1FTeXQ3bjJScFFfc1dmRkxwTV9fOEJQNWZRblc0X2drY2ZPeHM1S1Y4d0JyOG8wTXhaZk9rWVBOWmN1RF9saXZmeDh4TkotdTjSAXdBVV95cUxNZWoyT3Q2N0hhQlNKYmZianJLem1QUkJvZnVVd2x6OFlQbkd0MVp2bGNseU1sT0NxdF9jVVE1VUkxdUVESmw5UmIxbXNoRFQ2YmhNNmhPYlNwdXR1NGZ2WHNVbGNZUDlCZzNrM0gyTnVDUS1GSXNuUQ",
+    "source": "핀포인트뉴스",
+    "publishedAt": "2026-12-08T00:48:35+00:00",
+    "date": "2026-12-08",
+    "snippet": "중국 양청호 털게 항공 직송…제주 드림타워서 상하이 미식&nbsp;&nbsp;핀포인트뉴스",
+    "collectedAt": "2026-12-08T09:20:44.963130+00:00"
+  },
+  {
+    "id": "2c01f506f1c40899",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 명동·홍대 넘어 성수로…부산 택시 호출 116% 증가 - 뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxeWROLXV5RUFYU29oMk1iejlEc2xNVm9GSUdYUkZQRXM0NUZhYmtTeWswQVBkY2l3dG9DMmRULXJiT0Z2QXp2amcta3p4MlMxTTdFc01HNFQtTi1md0QtSm11UzNwSWpU",
+    "source": "뉴스1",
+    "publishedAt": "2026-12-08T00:33:16+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객 명동·홍대 넘어 성수로…부산 택시 호출 116% 증가&nbsp;&nbsp;뉴스1",
+    "collectedAt": "2026-12-08T09:20:46.023277+00:00"
+  },
+  {
+    "id": "5b54991011bd4657",
+    "keyword": "외국인 관광객",
+    "title": "\"외국인 관광객 잡는다\"⋯에이피알 '메디큐브', 국내 약국 유통망 확대 - 아이뉴스24",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVek1oNGVRQzRsdm82TGZaUENPZG5IaS0xR19SQnJBUV9wWXBmcTRGbWJrVVh6YUswRU1mRmptRUVlVFdiUl9TNURuWQ",
+    "source": "아이뉴스24",
+    "publishedAt": "2026-12-08T00:33:08+00:00",
+    "date": "2026-12-08",
+    "snippet": "\"외국인 관광객 잡는다\"⋯에이피알 '메디큐브', 국내 약국 유통망 확대&nbsp;&nbsp;아이뉴스24",
+    "collectedAt": "2026-12-08T09:20:46.022115+00:00"
+  },
+  {
+    "id": "79905fa240887c01",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객, 부산 몰렸다…택시 호출 증가율 1위 - 파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11UDIxNnlycy1VY283MUMwTzBmYmtvS0tjTVRRS3B0eTdjX3dLOU1IWUNMNDg5TnNvWkFEdmRmMEg0NE9WRVRYWWdOOF95akQxcjFLMFVlYTZ1dw",
+    "source": "파이낸셜뉴스",
+    "publishedAt": "2026-12-08T00:32:09+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객, 부산 몰렸다…택시 호출 증가율 1위&nbsp;&nbsp;파이낸셜뉴스",
+    "collectedAt": "2026-12-08T09:20:46.022202+00:00"
+  },
+  {
+    "id": "34e4b48b7b63effc",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객, 서울 넘어 지역으로…부산서 카카오T 호출 116% 급증 - 전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlckc4LVNwcXQtTjgtSm4tQ1RtdjF3M1VJX3hLZnRDd0doTG9QWThrYldMNWJpdVVuTHhnWlFicEt5M1hKS1FUdFJZdXdNZw",
+    "source": "전자신문",
+    "publishedAt": "2026-12-08T00:29:40+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객, 서울 넘어 지역으로…부산서 카카오T 호출 116% 급증&nbsp;&nbsp;전자신문",
+    "collectedAt": "2026-12-08T09:20:46.020702+00:00"
+  },
+  {
+    "id": "36b65896b2f87878",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객, 서울 넘어 부산으로…택시 호출 116%↑ - 이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWxCdThxWWNSbnV0d010VUVvd3NOc1NOVTdCWm94VDg2RXVUWC1qY05pcFlTbzl6UmRXUlBiODhkbFQxay1WLU4yLXF4aVFCeGJ1dVhwV1Q2T0RZekUzSkg2MXN2WndVQlp1bk9CT2xlbEh4dnRzM2JfSmZreUlFMA",
+    "source": "이데일리",
+    "publishedAt": "2026-12-08T00:22:02+00:00",
+    "date": "2026-12-08",
+    "snippet": "외국인 관광객, 서울 넘어 부산으로…택시 호출 116%↑&nbsp;&nbsp;이데일리",
+    "collectedAt": "2026-12-08T09:20:46.023635+00:00"
+  },
+  {
+    "id": "bfeffdb0d19fb96b",
+    "keyword": "외국인 관광객",
+    "title": "명동·홍대 찍고 성수·부산으로…외국인 관광객 택시 이동 달라졌다 - 머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tZVlRaVN1ektXcjhsVWl3VTZqTUx4QVRJOGpLZWZXcGlFM1ZpZ0ljNUpqdFV3dC1PTXdoMllRaGN2QWVGelRZbEhCVW5lVWVvd2QtWWhZNUZYTUN6d1Vmc0tNQUxoYWvSAWxBVV95cUxPQ1kyd2w5cC1Ic2xSNkhmNjdHOGItelhqSU15R0ROc01La0s0X3JCWVRMVFJ0VzJMNDB4Z0RiSUVvN0l4U3czSnhubHo3RF9HWDUyaFBRMUpUX0htMmJFQlJDVVZfOWRkdWdhdzM",
+    "source": "머니투데이",
+    "publishedAt": "2026-12-08T00:11:46+00:00",
+    "date": "2026-12-08",
+    "snippet": "명동·홍대 찍고 성수·부산으로…외국인 관광객 택시 이동 달라졌다&nbsp;&nbsp;머니투데이",
+    "collectedAt": "2026-12-08T09:20:46.020808+00:00"
+  },
+  {
+    "id": "f8a4cd1d2b74c60a",
+    "keyword": "외국인 관광객",
+    "title": "에이피알, 메디큐브 약국 유통 확대…\"외국인 관광객 소비 증가\" | - 연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcGttdl91Yko1VkVYNjUwMDJtUDJ5QW1GM3pncTRXNmNnZnViMU1MVzhuUXZrV0JfdEV2SEhHRXV6cnltZWtQWFVoMFJaUVN4U3UtT0xuNlN3OWpUbHNoLTJSWmh6eC1KeXJjU2VLb2F5TkZK",
+    "source": "연합인포맥스",
+    "publishedAt": "2026-12-07T23:38:55+00:00",
+    "date": "2026-12-07",
+    "snippet": "에이피알, 메디큐브 약국 유통 확대…\"외국인 관광객 소비 증가\" |&nbsp;&nbsp;연합인포맥스",
+    "collectedAt": "2026-12-08T09:20:46.021109+00:00"
+  },
+  {
+    "id": "2eb6a0e9e54f7c60",
+    "keyword": "외국인 관광객",
+    "title": "메디큐브, 이달 전국 약국 100곳 입점…외국인 관광객 공략 - 뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UTkZsZzB5LXQ3d1pzSTZOb0ZXVk5TTHFkdjhjSDdEU3ZHYlBNNllqM3RiSER3d1ZJR0M5UHpKOHMtMHZOcVZZWnlWZmFFcHU4TUlzVGF1ZkZfM01o",
+    "source": "뉴스핌",
+    "publishedAt": "2026-12-07T23:35:00+00:00",
+    "date": "2026-12-07",
+    "snippet": "메디큐브, 이달 전국 약국 100곳 입점…외국인 관광객 공략&nbsp;&nbsp;뉴스핌",
+    "collectedAt": "2026-12-08T09:20:46.021562+00:00"
+  },
+  {
+    "id": "6abf04ebea6e5820",
+    "keyword": "외국인 관광객",
+    "title": "에이피알, 메디큐브 약국 유통 확대…\"외국인 관광객 소비 증가\" - 연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94U2dFdWlCc0gzcnlRa2o4eWxpYlF1SkRxUWl5dWp6TEU4c2R1bXBRWVdSU3VQM3ZMMUplSEt6cHQwTm9EZVJsX3djSk9yNEgtVjZaNEYxLW5qMmJic21PWkdRRmxjUjR6NFdIbktKdTM",
+    "source": "연합인포맥스",
+    "publishedAt": "2026-12-07T23:31:26+00:00",
+    "date": "2026-12-07",
+    "snippet": "에이피알, 메디큐브 약국 유통 확대…\"외국인 관광객 소비 증가\"&nbsp;&nbsp;연합인포맥스",
+    "collectedAt": "2026-12-08T09:20:46.020604+00:00"
+  },
+  {
+    "id": "c6d4a6c71079db17",
+    "keyword": "외국인 관광객",
+    "title": "수원시, 3대 축제 앞세워 글로벌 관광도시 도약…외국인 관광객 194만명 돌파 - 뉴시니어",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55Y3FCY3g0aXdmTm1GeVhxdGxOdmlYdWJtWlFrVlFybXA5MjdoR3Z0bVBYbUVrSnFta2lQQlhqODI0VlhfWGF4R2hKVlpYaThfZ3I1MmlmUGNHbklpUzFXbmZGTQ",
+    "source": "뉴시니어",
+    "publishedAt": "2026-12-07T23:16:39+00:00",
+    "date": "2026-12-07",
+    "snippet": "수원시, 3대 축제 앞세워 글로벌 관광도시 도약…외국인 관광객 194만명 돌파&nbsp;&nbsp;뉴시니어",
+    "collectedAt": "2026-12-08T09:20:46.022929+00:00"
+  },
+  {
+    "id": "cb0d262939052cb8",
+    "keyword": "외국인 관광객",
+    "title": "[기고] 외국인 관광객 2천만 시대, ‘K-푸드 체험관’ 세우자 - 식품음료신문",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yVWhMakJKeGRYZnA0Rnd2eDgxVm54MFNvTXNpN3gwWFRjcVkyWVdoYzIySGMxVVhGOVVNZlV5M1g1Wk9aZW1QaDJXUnZ2N1RXdFlONmtEa2hjcWhzVTRlYWlPd1NNZ0dsUTRLR1Jtaw",
+    "source": "식품음료신문",
+    "publishedAt": "2026-12-07T22:40:00+00:00",
+    "date": "2026-12-07",
+    "snippet": "[기고] 외국인 관광객 2천만 시대, ‘K-푸드 체험관’ 세우자&nbsp;&nbsp;식품음료신문",
+    "collectedAt": "2026-12-08T09:20:46.021289+00:00"
+  },
+  {
     "id": "c67a5eb596b8e53e",
     "keyword": "외국인 관광객",
     "title": "대한민국 관광은 공항 입국장에서부터 시작, 신속·정확한 출입국심사로 관광 활성화 지원 - 한국방송뉴스",
@@ -9,6 +548,17 @@
     "date": "2026-12-07",
     "snippet": "대한민국 관광은 공항 입국장에서부터 시작, 신속·정확한 출입국심사로 관광 활성화 지원&nbsp;&nbsp;한국방송뉴스",
     "collectedAt": "2026-12-07T18:05:17.688415+00:00"
+  },
+  {
+    "id": "1ca677a76bf9a968",
+    "keyword": "외국인 관광객",
+    "title": "서초구, 여행업계와 손잡고 외국인 관광객 유치 나선다 - 탐사일보",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qelJpMGdsV082RlNZNDVRVWFXQWM0SEFMdGY5ZUI5Y21lOVdlVzZhdHp0VlUtYW5VaFROWmlaZ1hzZUZKR2dCaC1tc2JWTHhaVHJXWlF2LThyTmQ5LTA5UnhOSGNRX2c0VVE",
+    "source": "탐사일보",
+    "publishedAt": "2026-12-07T15:12:06+00:00",
+    "date": "2026-12-07",
+    "snippet": "서초구, 여행업계와 손잡고 외국인 관광객 유치 나선다&nbsp;&nbsp;탐사일보",
+    "collectedAt": "2026-12-08T09:20:46.023547+00:00"
   },
   {
     "id": "c645de1f735ea9d7",
@@ -704,6 +1254,17 @@
     "collectedAt": "2026-12-07T05:40:00.333992+00:00"
   },
   {
+    "id": "ed13bdc3fce4883a",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 카지노 실적 부진에도 성장 기대…직항 노선 확대 - 프라임경제",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kWUtSa3A3RWsyM2xMUG5QQlRDUmwzaWgyRFZoYldOb0VkaUZKdDZnTFJub3pvb2F0TGN0Z1dTNGJxb3BmbE1MVnFjTEY2UlJWU1lYdTQ1VGZwZ0VrYzVYQTFkWjJWZnpaUEZxQ1dxU0x2Zw",
+    "source": "프라임경제",
+    "publishedAt": "2026-12-06T23:59:21+00:00",
+    "date": "2026-12-06",
+    "snippet": "롯데관광개발, 카지노 실적 부진에도 성장 기대…직항 노선 확대&nbsp;&nbsp;프라임경제",
+    "collectedAt": "2026-12-08T09:20:44.962816+00:00"
+  },
+  {
     "id": "a77147f7247dd9cc",
     "keyword": "외국인 관광객",
     "title": "올해 외국인 관광객 15%↑…경북도, 체류 콘텐츠 늘린다 - 뉴시스",
@@ -823,6 +1384,28 @@
     "date": "2026-12-06",
     "snippet": "서초구, 여행업계와 손잡고 외국인 관광객 유치 나선다&nbsp;&nbsp;서프라이즈뉴스",
     "collectedAt": "2026-12-06T23:48:28.007361+00:00"
+  },
+  {
+    "id": "bb5dc92a454a76b5",
+    "keyword": "카지노 사업",
+    "title": "줄의 개수보다 규칙을 먼저 보는 중국 카지노 산업 - pekergyo.com",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5udW5fRXlOWkNid3VmSndVamg3akZkTi0wYktZeUE0UG1vNFl1SVNLZnU2QkNIOXhZZ1pud3RoUXowQzR2aVRKMnhqTHJXS1JYU0dzUU9yUkZUbm84bW5NdFZXcHllQ2N6c3JobA",
+    "source": "pekergyo.com",
+    "publishedAt": "2026-12-06T21:03:46+00:00",
+    "date": "2026-12-06",
+    "snippet": "줄의 개수보다 규칙을 먼저 보는 중국 카지노 산업&nbsp;&nbsp;pekergyo.com",
+    "collectedAt": "2026-12-08T09:20:45.430453+00:00"
+  },
+  {
+    "id": "a213a0aed1cb067d",
+    "keyword": "카지노 사업",
+    "title": "싱가포르 카지노 현황 공시에서 찾는 사업 목적 - belpostel.com",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oZDhYUUdsaW01UHc5djlVeUl2WkN6Wk5jV2QzbF95SUx0eWFVekRvZDBMM3dpT1pGVW1ycWU1d2wyYm9ZS1pNNE9kaWM4VUdMSnN3OU1OMDNFSE1RbHln",
+    "source": "belpostel.com",
+    "publishedAt": "2026-12-06T21:03:46+00:00",
+    "date": "2026-12-06",
+    "snippet": "싱가포르 카지노 현황 공시에서 찾는 사업 목적&nbsp;&nbsp;belpostel.com",
+    "collectedAt": "2026-12-08T09:20:45.430559+00:00"
   },
   {
     "id": "6dabfc79ced71660",
@@ -1065,6 +1648,17 @@
     "date": "2026-12-06",
     "snippet": "전국 카지노 전공생 제주로… 제주관광대, 실무교육·채용상담 연계&nbsp;&nbsp;파이낸셜뉴스",
     "collectedAt": "2026-12-06T14:59:56.609638+00:00"
+  },
+  {
+    "id": "a445926c9e67e6ad",
+    "keyword": "카지노 사업",
+    "title": "파라다이스, 메종글래드 제주에 500억…호텔·카지노 시너지 노린다 - Daum",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ETi1wUkc2bEZYMEhsaGVPSG1yV0FoRVhzNU01cWNMa1g5U1JqS0RmWERFblkyeV9YZk5zcXJIVkFGOHZ5cVE",
+    "source": "Daum",
+    "publishedAt": "2026-12-06T03:20:05+00:00",
+    "date": "2026-12-06",
+    "snippet": "파라다이스, 메종글래드 제주에 500억…호텔·카지노 시너지 노린다&nbsp;&nbsp;Daum",
+    "collectedAt": "2026-12-08T09:20:45.430112+00:00"
   },
   {
     "id": "a6698989559aaea0",
@@ -1606,6 +2200,17 @@
     "collectedAt": "2026-12-04T20:11:18.886238+00:00"
   },
   {
+    "id": "088b8e2a5ae2dca7",
+    "keyword": "카지노 사업",
+    "title": "대한민국 정부의 카지노 사업 승인 - 브런치",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kWlMyZk9XZHliVGJiUDN3TFFIMzM5NHNiSUpXc3d3cUtHTnJxc3FDQ2JVY0pMWDBuTXo4QVFjVmZ0Tm5zaUpZ",
+    "source": "브런치",
+    "publishedAt": "2026-12-04T08:15:42+00:00",
+    "date": "2026-12-04",
+    "snippet": "대한민국 정부의 카지노 사업 승인&nbsp;&nbsp;브런치",
+    "collectedAt": "2026-12-08T09:20:45.430323+00:00"
+  },
+  {
     "id": "dbd4e65d40638ec4",
     "keyword": "외국인 관광객",
     "title": "외국인 관광객, 서울서 지갑 열기 쉬워진다…‘글로벌 결제 앱’ 구축 - 헤럴드경제",
@@ -2088,6 +2693,17 @@
     "date": "2026-12-03",
     "snippet": "\"사랑의 불시착 보고 왔어요\"…외국인 41만명 몰린 '핫플' [전선의 손익계산서]&nbsp;&nbsp;한국경제",
     "collectedAt": "2026-12-04T09:26:37.693878+00:00"
+  },
+  {
+    "id": "9479b4e9c8de6af0",
+    "keyword": "카지노 사업",
+    "title": "베인·한화도 얽힌 카지노 금융, 내년 2.2조 차환 앞두고 규제 복병 - 인베스트조선",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc05OTkViWE9VOGYwVE1KVHJZQWJBMEhoQVB4ZlcyeDI3ZENETDlWNHc4Qk16MV93dURIb3JGdUtvc3hSRlBsTi1RWnVGbUszNkRtaDdDWDBnbTRHV2RhZ28xN05hOTJXM29OUnVQM1pXUzhWOXNpU0djSXl6dFh3eUw1NA",
+    "source": "인베스트조선",
+    "publishedAt": "2026-12-03T22:00:00+00:00",
+    "date": "2026-12-03",
+    "snippet": "베인·한화도 얽힌 카지노 금융, 내년 2.2조 차환 앞두고 규제 복병&nbsp;&nbsp;인베스트조선",
+    "collectedAt": "2026-12-08T09:20:45.430221+00:00"
   },
   {
     "id": "8f5099075fb7181e",
@@ -2968,6 +3584,17 @@
     "date": "2026-12-02",
     "snippet": "서울 찾은 외국인 관광객 1480만 명…소비액 10조 원 돌파 눈앞&nbsp;&nbsp;서울뉴스통신",
     "collectedAt": "2026-12-02T09:55:40.084135+00:00"
+  },
+  {
+    "id": "8735f963f3f4167a",
+    "keyword": "파라다이스 주가",
+    "title": "파라다이스 9570원 마감…3분기 영업이익 641억원 - 잡포스트",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92ZXhvVm9KakwxaGRFTVRBZUVMZE9GMVFJNDQ3YjRRZ3hMcS1rTXJDTkoycldFcGNILVJiSUZ4ZTk2bDhtRTVNNGRMV0xCZ1ZKclJJLVlLODZPVEthdVo4Q21TLWV5N3Y4LVNkdzRn0gFyQVVfeXFMUGJRTDNnZExZRjNDTnlQMmVJNUtFUFo3cHVuRV9uLWRqakFHbm5LSjY0Ty1iNzZQVldxS09vSUhDN3BfbFFaZU00ZndlWmFmYjQ0RGFodC1jaWZvalctRkVxQzNBSkFiY2lFazZuSUtXZmJ3",
+    "source": "잡포스트",
+    "publishedAt": "2026-12-02T06:51:58+00:00",
+    "date": "2026-12-02",
+    "snippet": "파라다이스 9570원 마감…3분기 영업이익 641억원&nbsp;&nbsp;잡포스트",
+    "collectedAt": "2026-12-08T09:20:46.485878+00:00"
   },
   {
     "id": "0d59964392659935",
