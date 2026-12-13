@@ -1,5 +1,401 @@
 [
   {
+    "id": "46a2eb19d7dcf169",
+    "keyword": "외국인 관광객",
+    "title": "경주시, 지역 찾은 외국인 관광객 올해 160만명 넘어 - 헤럴드경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qakNGTDEtZ1A4c2ZHMm1vWDMxbEVtWUdsN0p2bU9NVlRyMXZvMk1CWDVHY3hBeUctZXQwNjhDd3BQemdoNUJSb0lWTDlrM0NzcDEzR3J3",
+    "source": "헤럴드경제",
+    "publishedAt": "2026-12-13T20:28:18+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주시, 지역 찾은 외국인 관광객 올해 160만명 넘어&nbsp;&nbsp;헤럴드경제",
+    "collectedAt": "2026-12-13T20:43:46.163041+00:00"
+  },
+  {
+    "id": "6378d7543969aa16",
+    "keyword": "롯데관광개발",
+    "title": "서산 대산항 모항 크루즈 재시동, 크루즈산업 본격 활성화 - 메가충청뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ic2NfTldyYmlTRUliQ3VwMDBGVVVoVUJJNTF2MXN5MlhpS19wNTlLcHV5ckV4ZU1NaXJqWlBwS1NtbkhpMjdsaG42OU1LYk1XeHZpcDBUMXRkUGh0MWhnOFR5d1pIVHpLeVlMRg",
+    "source": "메가충청뉴스",
+    "publishedAt": "2026-12-13T20:10:31+00:00",
+    "date": "2026-12-13",
+    "snippet": "서산 대산항 모항 크루즈 재시동, 크루즈산업 본격 활성화&nbsp;&nbsp;메가충청뉴스",
+    "collectedAt": "2026-12-13T20:43:45.191740+00:00"
+  },
+  {
+    "id": "3bc875a8aa633bca",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만명 돌파…전년보다 24% 증가 - 아주경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JNEhpQVFPRXY2dnVPQ0wzUFVyMTRteHJQeXVtS01RZEtzUHROUEpybGVjT2FQaWhZb3NXZWdlbGszM0JodEdaRDBQN2JCLWstNks5UnBGNWo4d9IBWEFVX3lxTE1GTEtwZWlvc2dNbXoyTjFfam94QTd5eXdmSnN6RWdqYk9PQXB0THBsT3NYYndnRWo4QWpQWW04LVFjUUpkaHdnOE1lMVdfRFk4YUVlZFRreXg",
+    "source": "아주경제",
+    "publishedAt": "2026-12-13T20:00:00+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만명 돌파…전년보다 24% 증가&nbsp;&nbsp;아주경제",
+    "collectedAt": "2026-12-13T20:43:46.162089+00:00"
+  },
+  {
+    "id": "712134158abc44ab",
+    "keyword": "외국인 관광객",
+    "title": "동남아 관광객 사로잡은 강원의 겨울 - 강원도민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hVGRxUTI3ckNiMXZSbGpBTDRzOWVtUTRZaU1IeXhJd0Z4SUpPRjNZekdzZnpjY2J1MEdlSG50VkNwVTNKNDNzZ2tJOXpDREo2MFFfRzlETlZ1OHhwRVZKQkFETUFhbGM",
+    "source": "강원도민일보",
+    "publishedAt": "2026-12-13T15:02:02+00:00",
+    "date": "2026-12-13",
+    "snippet": "동남아 관광객 사로잡은 강원의 겨울&nbsp;&nbsp;강원도민일보",
+    "collectedAt": "2026-12-13T20:43:46.163256+00:00"
+  },
+  {
+    "id": "2133becc9a813262",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만명 돌파…전년 대비 24% 증가 - 웹플러스뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2RENGbDM5WEVNVUZWRHRjaVZ5ZWhMRzlPVkpvODYwc2l2MHdJWW9NeW93OGVoU2JMMjYyaXZLb2Z5clFIbnNZdDdReFB5WWRvNl9vOWRhWHphY1JWTUZ6MUpjRDI2WEdVX2Fn",
+    "source": "웹플러스뉴스",
+    "publishedAt": "2026-12-13T13:57:30+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만명 돌파…전년 대비 24% 증가&nbsp;&nbsp;웹플러스뉴스",
+    "collectedAt": "2026-12-13T20:43:46.161935+00:00"
+  },
+  {
+    "id": "cca54a46869dbcbf",
+    "keyword": "외국인 관광객",
+    "title": "경주시, 1~11월 외국인 방문객 160만 명 넘어 전년보다 24% 증가 - 매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91MURDbzlQRVZPNi1Jc2RsSXprcjdZNW43dzJ2aVE3QVlKaS1vdVlpX0dwMUxPSU5mMlAzNkJMZjc5TDlzZlQ4Nm90Q1dEZlZIbThMNWRVMHZUNFpBdk1yN2ZjaGI",
+    "source": "매일일보",
+    "publishedAt": "2026-12-13T13:45:46+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주시, 1~11월 외국인 방문객 160만 명 넘어 전년보다 24% 증가&nbsp;&nbsp;매일일보",
+    "collectedAt": "2026-12-13T20:43:46.162014+00:00"
+  },
+  {
+    "id": "d958b74c78a6ff16",
+    "keyword": "외국인 관광객",
+    "title": "카카오, 외국인 관광객 이동 데이터 분석·AI 전문능력통합 기술연구성과 공개 - 웹이코노미",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00cUtTaXJ0cXRqQU9lenRhWER5UHF5RWFtOGxZbWdxVS1LaW5TMG9OSjktSmx2WDZQNEU4N2NSaHJzSi1nRVBiRXg4dTdzYWRFNDFxeWNERWh0YVR1M25vazBCbFk2c1Yxb2dBQ3Jlbllzdw",
+    "source": "웹이코노미",
+    "publishedAt": "2026-12-13T13:42:57+00:00",
+    "date": "2026-12-13",
+    "snippet": "카카오, 외국인 관광객 이동 데이터 분석·AI 전문능력통합 기술연구성과 공개&nbsp;&nbsp;웹이코노미",
+    "collectedAt": "2026-12-13T20:43:46.162898+00:00"
+  },
+  {
+    "id": "3070b2c30751782a",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만명 돌파…APEC 개최 효과 지속 - 노컷뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qMnUtNGpQUVIxTUhUWGtrTVBDaUlIUEtsUzZ3MmlQaUtEYUJJZml1akQxZVRxc0hkdUNMRWJjQjU5Mkc0NkpEY2x6X1QwZjFGUUE",
+    "source": "노컷뉴스",
+    "publishedAt": "2026-12-13T11:53:31+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만명 돌파…APEC 개최 효과 지속&nbsp;&nbsp;노컷뉴스",
+    "collectedAt": "2026-12-13T20:43:46.162969+00:00"
+  },
+  {
+    "id": "d85ae88ff995e2bc",
+    "keyword": "중일갈등",
+    "title": "중일갈등 속 열린 난징대학살 추모식…中 \"日군국주의 부활 용납 못해\" - 이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWVqMF9yU0J2Z2VIRGRtU1dJelZGS2VwQ0VYSW1NY01nWXh3LXdsaHVhc1h3YlJtZkV2NUNmenZQRXdfMW4zMHZPWXFoUnlyZFFDcTdZSkxseFhvd1ZIRjFpUWZYQ2U4LUhLeVQ1dzlCYlFUaXJhWnFZd2x1NFVIcw",
+    "source": "이데일리",
+    "publishedAt": "2026-12-13T11:16:55+00:00",
+    "date": "2026-12-13",
+    "snippet": "중일갈등 속 열린 난징대학살 추모식…中 \"日군국주의 부활 용납 못해\"&nbsp;&nbsp;이데일리",
+    "collectedAt": "2026-12-13T20:43:44.651019+00:00"
+  },
+  {
+    "id": "92e6ac9dbd8fa0b3",
+    "keyword": "외국인 관광객",
+    "title": "경주, 외국인 관광객 160만명 돌파…작년 대비 24% 증가 - 전국안전신문",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44WnVxdTRRamtCNXBULXFHVlUyOElqVHZidEdPVjJOTEpvTERxX2ZrM2tfNDJGTkUyRjRLanUwRUVZRzFlSk44YzNGcDE",
+    "source": "전국안전신문",
+    "publishedAt": "2026-12-13T11:16:02+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주, 외국인 관광객 160만명 돌파…작년 대비 24% 증가&nbsp;&nbsp;전국안전신문",
+    "collectedAt": "2026-12-13T20:43:46.162318+00:00"
+  },
+  {
+    "id": "5ee6bb541bfe0b44",
+    "keyword": "외국인 관광객",
+    "title": "부산 이야기 담은 굿즈 400여 종 개발…외국인 손님 북적 - 국제신문",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc3k5aXMyWlRFbmsyZU1uOGZRdjhVUS10cHFkcDVVVjNwT2thVTNqdXdGYWxZWXhXZXJIdmFacEdUbzNVanZFRlJRaWhqaGtNNUYwM1Y4Q3FlLWRMLUN1dkRJUE9nQzRvNHgwdXVrR1ctX3ZnbzRJdGU5U1NrVkVBUVNNTUxhMGp3SlRURmxR",
+    "source": "국제신문",
+    "publishedAt": "2026-12-13T10:23:00+00:00",
+    "date": "2026-12-13",
+    "snippet": "부산 이야기 담은 굿즈 400여 종 개발…외국인 손님 북적&nbsp;&nbsp;국제신문",
+    "collectedAt": "2026-12-13T20:43:46.163825+00:00"
+  },
+  {
+    "id": "94a5089143c3cc84",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만명 돌파···전년보다 24% 증가 - 뉴데일리 대구경북",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SZGVkSGUtc3phME43YWhocGhTeFdFNTRVMnppZTVUbERMZTZ5U3M3Uy1XYlBBdHR0THhyeVFraGtPXzNROC16Zmw0VkhJX2YxdkVqLU1xRnZXeXV1TXdtWnhvdnhLZUdwaHc2RU5QQ011MXJ4M1VvYjFR0gF_QVVfeXFMT1FRemdzZ1pYVUE4aUExR2pCRVQ3aXlVWnZZakd3LVRIakxCQnZkVVlYQ0VUcTR3d1p2aUROdmxUSDEwUHloV19aMVJhTE9zNnQ2TFI2Qkl2UWhQcVlyRmVNYXNrSy13Qzk0bmlzcC1WVEllcE4xTGRQMVpvWjVxNA",
+    "source": "뉴데일리 대구경북",
+    "publishedAt": "2026-12-13T10:19:33+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만명 돌파···전년보다 24% 증가&nbsp;&nbsp;뉴데일리 대구경북",
+    "collectedAt": "2026-12-13T20:43:46.162164+00:00"
+  },
+  {
+    "id": "57dd69c74519a445",
+    "keyword": "중일갈등",
+    "title": "중국, 중일갈등 속 난징대학살 추모…“일본 군국주의 부활 용납 못해” - KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LaW1nRWxURjREM2otME9uc1VraERUdFQ5aUZxQ01tTVh3d2hSQlZxcWMtN0hTcUVNaWwtVjhYd0ZOUzE4emk1X0cxbXZzQTVHXzYzVXdLT3hjOFU",
+    "source": "KBS 뉴스",
+    "publishedAt": "2026-12-13T09:57:00+00:00",
+    "date": "2026-12-13",
+    "snippet": "중국, 중일갈등 속 난징대학살 추모…“일본 군국주의 부활 용납 못해”&nbsp;&nbsp;KBS 뉴스",
+    "collectedAt": "2026-12-13T20:43:44.650911+00:00"
+  },
+  {
+    "id": "54543933ff17d1e5",
+    "keyword": "중일갈등",
+    "title": "中, 중일갈등 속 난징대학살 추모…\"日군국주의 부활 용납 못해\"(종합) - 연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRR2YtVGNQNHJlc2ZKWEVlbWN2SFlucXRJZGc2YzRkZlhnY2ZwRmFwQ210YlQzNF82N0JLUzZpR2RLaWEtS2dQdTB5YkVwaGFoRkMxdC1EWVRQYnPSAWBBVV95cUxPSW45b3hZRjJOeFlCakdFRWg3UEJWYUJIMVRPUE1kNnpjdndqMS1sMDhQaDV6cko0N29IaVpIb3lVSWRLTk9YUG9XbTRTaFhvQ0t5d3VwbWR5VnJXZExWUkE",
+    "source": "연합뉴스",
+    "publishedAt": "2026-12-13T09:12:19+00:00",
+    "date": "2026-12-13",
+    "snippet": "中, 중일갈등 속 난징대학살 추모…\"日군국주의 부활 용납 못해\"(종합)&nbsp;&nbsp;연합뉴스",
+    "collectedAt": "2026-12-13T20:43:44.650684+00:00"
+  },
+  {
+    "id": "c106a47e7dd80d94",
+    "keyword": "외국인 관광객",
+    "title": "[미지답 칼럼] 가덕도신공항은 지역균형발전 시험대 - 한국일보",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1NDZNY2dVMzgzWU1zZ3hCQWhZemxpTjhCQmx1S25VS29yMTV3RU53RmhpczV3bFhSSVhGaWpOUWV3T3RGLS1ZV2hGNXhSMXA0V21NMERXVTRvRjd2b0xSY2d4RUxlLVZOdS1DNWVB0gFzQVVfeXFMUFdEMmVqVTNTMWRPb1JKSEM3VWtQQnFtMlpYY2FKa3pETHZLWjUwT2VOOEdWSXBPd0IxOTFvWEdzelZGQ1RseUw0akMtd2xMeEx6VU1wczFZeGhkNUF4NDJlTWcxeTJqM2FCUDVoSzliSThsZw",
+    "source": "한국일보",
+    "publishedAt": "2026-12-13T09:00:00+00:00",
+    "date": "2026-12-13",
+    "snippet": "[미지답 칼럼] 가덕도신공항은 지역균형발전 시험대&nbsp;&nbsp;한국일보",
+    "collectedAt": "2026-12-13T20:43:46.163897+00:00"
+  },
+  {
+    "id": "fa413ed95ba67aee",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객, 우리 수출의 새로운 기회[열린송현] - 서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fNWtkVnNUNGtBWGpNNXl6SVVTamlXVXlGSGJHdmplNHFuR3I3azNLdXFzZk5Ua3g5TVhidGRBNXNDOWtGRzBIZTlSUkhPR3dIbXfSAVNBVV95cUxQN0htd1NTNllRQ2ZLb2h4ek82VTU2MnhyTUx1VkRjQ3paSFZOT1lCTnkwYkN1THV2OG0zaFdMR1Z4ZC10SlRxUnRCajV1YTd5TjRNSQ",
+    "source": "서울경제",
+    "publishedAt": "2026-12-13T08:52:51+00:00",
+    "date": "2026-12-13",
+    "snippet": "외국인 관광객, 우리 수출의 새로운 기회[열린송현]&nbsp;&nbsp;서울경제",
+    "collectedAt": "2026-12-13T20:43:46.162461+00:00"
+  },
+  {
+    "id": "85ffa35bc3432a4a",
+    "keyword": "외국인 관광객",
+    "title": "대전 외국인 방문 100만 시대…대중교통은 여전히 내국인 위주 - 대전일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54OHVENjlVa0Y3dXB4M2RZRXRfOG0wM3lyYVlXem1ac05HQllGVWUwNVhzcHVGZjdNOFRQNXJ1M3ZhU2lkZ2l3NUtvd19iTlU0TGZveTR5azJ2Zk43b3dXMXFuZUwwUXBHeHpGWlk2SdIBc0FVX3lxTE9YNlVtRWpwUmhUdjRGbW5BSE4tcVg2bHdOOTEtUUZpanUweDdmWWpyaDJYMFFNajhDZlVSa1FwWWkweHRfM1AwZDdQT0xmaEpuVjFWeEtYMWlGOUxEUmhBc0tRS29ab1MyTmdLckkxU0xUR1U",
+    "source": "대전일보",
+    "publishedAt": "2026-12-13T08:36:00+00:00",
+    "date": "2026-12-13",
+    "snippet": "대전 외국인 방문 100만 시대…대중교통은 여전히 내국인 위주&nbsp;&nbsp;대전일보",
+    "collectedAt": "2026-12-13T20:43:46.164184+00:00"
+  },
+  {
+    "id": "e26d98c4d1700098",
+    "keyword": "외국인 관광객",
+    "title": "\"APEC 이후 세계가 찾는 경주\"…외국인 관광객 31만명 늘었다 - 국제뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZUtKamhrS2FRZUxmUi0ySkZ0R2d0ZVk1UkFOUC1tdXYyRDM0STZmQi03OVVuMWVSNWlGelFoRzNUcFZwclg4N2VTRkNSSkIxRmJ2MGVaT1pzUVhZSnZmOC1tZEtaVFlSTjhzbEZn",
+    "source": "국제뉴스",
+    "publishedAt": "2026-12-13T08:10:10+00:00",
+    "date": "2026-12-13",
+    "snippet": "\"APEC 이후 세계가 찾는 경주\"…외국인 관광객 31만명 늘었다&nbsp;&nbsp;국제뉴스",
+    "collectedAt": "2026-12-13T20:43:46.164254+00:00"
+  },
+  {
+    "id": "cd94aa9b6c45772a",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만 명 돌파…전년 동기 대비 24% 증가 - 드림저널",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GYVRDbDJaNXhRODB0MzBKUWdUT1NHakN1VEczUmc0ZnI0VXlYLTdRLVRwT0VDdVMzclFJWkx2UGNrLXF2NlE",
+    "source": "드림저널",
+    "publishedAt": "2026-12-13T08:05:00+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만 명 돌파…전년 동기 대비 24% 증가&nbsp;&nbsp;드림저널",
+    "collectedAt": "2026-12-13T20:43:46.162826+00:00"
+  },
+  {
+    "id": "165315c87fb07dc0",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 11월까지 160만명 돌파…작년 같은 기간보다 24% 늘어!... - 대한투데이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QYjM4RGlqOEJVQ3g4dWd5dE0tVDJyQWFjM1FOZExUMXF3SzNZc1VkbUxfb0tCeFF3bHIyVUpRTTNrd3ZsUHJGWERYRFZhZWJEdTBsaG93YWNZVXVVRVRNZHNFU1YxMHR2d1E",
+    "source": "대한투데이",
+    "publishedAt": "2026-12-13T07:56:37+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 11월까지 160만명 돌파…작년 같은 기간보다 24% 늘어!...&nbsp;&nbsp;대한투데이",
+    "collectedAt": "2026-12-13T20:43:46.162607+00:00"
+  },
+  {
+    "id": "35fdeadd73dabb46",
+    "keyword": "중일갈등",
+    "title": "중일 갈등 속 中 난징대학살 추모식 거행 - 아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4Ny14VWljZUdRRHYyOGY2MFRoYU51Uk51YXZDT3dTY1FaWE4wcVlucFZjMWNid2g2ckI4ODV2WDN3ZTVWOUVzTTFzdzB2X09IRHlOUHNkQlBONm8tODRkZUlPa09BYklRUFAwMDNB",
+    "source": "아시아투데이",
+    "publishedAt": "2026-12-13T07:51:37+00:00",
+    "date": "2026-12-13",
+    "snippet": "중일 갈등 속 中 난징대학살 추모식 거행&nbsp;&nbsp;아시아투데이",
+    "collectedAt": "2026-12-13T20:43:44.650814+00:00"
+  },
+  {
+    "id": "6421b41f747ddaea",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 11월까지 160만 명 돌파…전년 동기 대비 24% 증가 - 경북일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oRFZxMjN1aUljZ191QkE3R0wxdTM4ZkxNZENyUm9Zc0QzdW1PX2ZMMVdyOEtUaVJ6czVyNjBYSFhROUhUY01KWlEzdFlsZlAwNm1qYm9aRG9aSDlfUWRiMk5TcWh0amVRbFdXUDJJOA",
+    "source": "경북일보",
+    "publishedAt": "2026-12-13T07:15:19+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 11월까지 160만 명 돌파…전년 동기 대비 24% 증가&nbsp;&nbsp;경북일보",
+    "collectedAt": "2026-12-13T20:43:46.161851+00:00"
+  },
+  {
+    "id": "1cd6dd5bf066da29",
+    "keyword": "외국인 관광객",
+    "title": "경주 찾은 외국인 관광객 160만명 넘어섰다…연간 180만명 돌파 '관심 집중' - 이로운넷",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93NDA2Ql9uWlk3Uk8ya3BJYUcyLVVyRDBfcmFTR0djdmtqcmFfNHhYVXlGSWRtcnZWZHFLdjZpc1EySklpMU83UVZBVURUXzFEZzVkbWFyNy1PQUJoenVjcElFaGJmdw",
+    "source": "이로운넷",
+    "publishedAt": "2026-12-13T07:04:17+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 찾은 외국인 관광객 160만명 넘어섰다…연간 180만명 돌파 '관심 집중'&nbsp;&nbsp;이로운넷",
+    "collectedAt": "2026-12-13T20:43:46.162532+00:00"
+  },
+  {
+    "id": "2988b3f20cc463a2",
+    "keyword": "외국인 관광객",
+    "title": "경주 찾은 외국인 160만 명 넘어 작년보다 24% 늘어 - 뉴스클레임",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52S3g2RjlZMFhWQmNSS3lnTExDak5wUDExWjJnSURCOWx2LVNFTkNrX3owMklGRUFuTkNKZGFfTUYxWWRpWWlTWEhvLUdtU3ZqRHM5eFJST1hQRktlWmRZNjEyVEhRTmZuVVJGR1BqMTnSAXRBVV95cUxNYlc4YWVmOFEtMU82ZGE3clFTMVg3T1BTU21pZjZWbnA5N0xYbVZZWVRUVk1TeVp3NlN3SzV4OFdwRjgwZ0ItNVkwRThDSzllb095VjNoY0Q0Y0JiSXJPcUxOQU52LXEwZzRnUXE2MnFLRy0yaA",
+    "source": "뉴스클레임",
+    "publishedAt": "2026-12-13T07:02:28+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 찾은 외국인 160만 명 넘어 작년보다 24% 늘어&nbsp;&nbsp;뉴스클레임",
+    "collectedAt": "2026-12-13T20:43:46.164111+00:00"
+  },
+  {
+    "id": "f834af3e8f9bcf51",
+    "keyword": "외국인 관광객",
+    "title": "경주시, 외국인 관광객 11월까지 160만명 돌파…전년 대비 24% 증가 - 메트로신문",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92cE16VFFsVXVvajNtNmRlOW9SOEVnMDQ3V0RiaE9yTXNCTUQ4TTJwTy1Deng5bzJMb0VsYTl3eU81VGxSN3g4WFdfYmFiRFVyWTZUdjNqOUJ6dl9TV1FjMA",
+    "source": "메트로신문",
+    "publishedAt": "2026-12-13T07:00:51+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주시, 외국인 관광객 11월까지 160만명 돌파…전년 대비 24% 증가&nbsp;&nbsp;메트로신문",
+    "collectedAt": "2026-12-13T20:43:46.162236+00:00"
+  },
+  {
+    "id": "b3f0ced36fb9af9c",
+    "keyword": "외국인 관광객",
+    "title": "[패트롤]경주시-칠곡군-칠곡군의회-달서구-경북문화관광공사 - 에너지경제신문",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94ZkhRNmxMVHc4d2RaT3RGQTVRZHZWUmlZS3EwUTdoakp2Q0VTdnJVRXlWR2lzS2xlX2drcUNBT1ZwVmswa0NlUEptTjBsNVFGZjNpVjd1Nmpjd28",
+    "source": "에너지경제신문",
+    "publishedAt": "2026-12-13T06:59:42+00:00",
+    "date": "2026-12-13",
+    "snippet": "[패트롤]경주시-칠곡군-칠곡군의회-달서구-경북문화관광공사&nbsp;&nbsp;에너지경제신문",
+    "collectedAt": "2026-12-13T20:43:46.163967+00:00"
+  },
+  {
+    "id": "63e05c53b9ebc019",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 연간 180만명 도전 - 중도일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92d0JoXzRiZEt6RHI5SXRZT1lDNTBQWDBQUTBIaUtGbXRBRWhfbEVJVTZybXdGSU0wM2QxN3B5SW1TZVprUzlCSllwUDFYdFBWcnc5MUlVR0N2NlNZV2VldG9BRXk",
+    "source": "중도일보",
+    "publishedAt": "2026-12-13T06:26:30+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 연간 180만명 도전&nbsp;&nbsp;중도일보",
+    "collectedAt": "2026-12-13T20:43:46.163406+00:00"
+  },
+  {
+    "id": "e5167c3581360eb0",
+    "keyword": "외국인 관광객",
+    "title": "경주 방문 외국인 160만명 넘어… 전년 대비 24% 급증 - 한국일보",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwNnZfSGFjSWU5QTQ2cXVfVDZmSkxMN0RwN0h5OXNRMU9TMHo4V0FWdzNaVkE5UmdEYnd5eFRnTm43V2tRZ3BsdTl6SnRSX3pUZWdfUGVpRUhlSWM0Q3Q2RW11cDNsRXo5WjFnY2dB0gFzQVVfeXFMUEhESnU4M3E3cDg2QlJjaXFCclNLaFR3WXowWGdtQ1VaNm1fWnFCaFhwVmJ1eERqTUloamxCdFduNWh1NFZ2U3VRdGdhRllFYVh5UC1YUkpGWFBXTFRTXzJjLU5GZ09tSFVRRVZMZklqUnB5MA",
+    "source": "한국일보",
+    "publishedAt": "2026-12-13T05:50:00+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 방문 외국인 160만명 넘어… 전년 대비 24% 급증&nbsp;&nbsp;한국일보",
+    "collectedAt": "2026-12-13T20:43:46.163685+00:00"
+  },
+  {
+    "id": "df51f064d4cb3dde",
+    "keyword": "외국인 관광객",
+    "title": "[SEOUL NOW] 외국인 관광객 발길 이끈 ‘서울달’… 여의도 관광지형 바꾼다 - www.dt.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4NmNIMHBJVWN1ZmJ2RHVXVDZNNUthcXo1YkIySVVKaUNUVG04RDJ2YnRkTWJyLUxOclViWnNpTE5DMDI5dWtkcVNfRFFYUQ",
+    "source": "www.dt.co.kr",
+    "publishedAt": "2026-12-13T05:46:53+00:00",
+    "date": "2026-12-13",
+    "snippet": "[SEOUL NOW] 외국인 관광객 발길 이끈 ‘서울달’… 여의도 관광지형 바꾼다&nbsp;&nbsp;www.dt.co.kr",
+    "collectedAt": "2026-12-13T20:43:46.161750+00:00"
+  },
+  {
+    "id": "83582a56aeaf81ff",
+    "keyword": "중일갈등",
+    "title": "中, 중일 갈등속 난징대학살 추모식…\"2차대전 승리 성과 수호\" - 연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Gb1pkVlNWVnhXbXAxSFZCM3IxV25yZnp2Rmk2WktQWnEzMy0xd0czMS1aaWdtSW1PS3ZGcDlTdmdFd1JKSkN6R01UMm5sMlRkWktaWFpPSFVvUVXSAWBBVV95cUxOOFlVWHVGV3VrOGs5Vmt1YlhzMGFtMEcxaGRYTVV6QVhncm9pU3lZOGlpX1lUQWhNeU9tWFdoQXhuMnprMjMzWVBneTNuM0ItSkoySTlxMm5jelFrUzJIRGc",
+    "source": "연합뉴스",
+    "publishedAt": "2026-12-13T05:41:07+00:00",
+    "date": "2026-12-13",
+    "snippet": "中, 중일 갈등속 난징대학살 추모식…\"2차대전 승리 성과 수호\"&nbsp;&nbsp;연합뉴스",
+    "collectedAt": "2026-12-13T20:43:44.651110+00:00"
+  },
+  {
+    "id": "5fd513dbe73d9c18",
+    "keyword": "카지노 사업",
+    "title": "\"위기 극복 위해 제주 오픈 카지노 도입 검토해야\" - 삼다일보",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRzlkX2kwcFZabEJUUi1kMlJCYlFLbG1leXRXbWhtY0xhSm1KaEpDMEpZZXdtdlctNzdobW1wSHJSdUcwWUlrT1ZqR1BCT19ZYVZrZ0JZN0psdEc0Z3BDczU5Yi1jSnRPYUZMSw",
+    "source": "삼다일보",
+    "publishedAt": "2026-12-13T05:21:53+00:00",
+    "date": "2026-12-13",
+    "snippet": "\"위기 극복 위해 제주 오픈 카지노 도입 검토해야\"&nbsp;&nbsp;삼다일보",
+    "collectedAt": "2026-12-13T20:43:45.667560+00:00"
+  },
+  {
+    "id": "c5d8b209238fb414",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만명 돌파…지난해보다 24% 증가 - 아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrTjZjZ19LeExNbEdYdkZsNzNsOS1XaVZjT1ZqX1lER190SC13ZzlYeU9pd3pZdDJfY0tNeENnYnVndkZwbnVZWHRQTkc3QXVoSmYxV3Q2ZWNWNVlKb0Q2N3p2R0ZWbHFQR2JkdTVB",
+    "source": "아시아투데이",
+    "publishedAt": "2026-12-13T04:16:37+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만명 돌파…지난해보다 24% 증가&nbsp;&nbsp;아시아투데이",
+    "collectedAt": "2026-12-13T20:43:46.162390+00:00"
+  },
+  {
+    "id": "2fe5e518b8c96ed0",
+    "keyword": "외국인 관광객",
+    "title": "경주시 외국인 관광객 160만명 돌파…전년보다 24% 증가 - 시사포커스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aTEQ0NnlTMjBtVzhRTG15VWpjUXJmdzJpUGFCQVZXWWdCTjNCTHE0d2lPMGpMam9Gb0lWZVVXcHFtX0VyMWlnUnJ3OXA5UWY4TjNrZzNsaHFGNlpEZ2IyWjlwdjJYR1c5RDlZUFlRVQ",
+    "source": "시사포커스",
+    "publishedAt": "2026-12-13T03:58:12+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주시 외국인 관광객 160만명 돌파…전년보다 24% 증가&nbsp;&nbsp;시사포커스",
+    "collectedAt": "2026-12-13T20:43:46.163545+00:00"
+  },
+  {
+    "id": "e4f2afbea59b8a34",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만명 돌파···연간 180만명 눈앞 - 디트NEWS24",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80clBTLW9UWGg3ak1xOGdxai1ZeHZzaEFXWlJNVkdjMEk2LXhiSkZGc1FCVlhMRkxQTWp0VVMyQWJvS1d3UlBEWWpQTDBYb1pCc0tOUEQzMmdBRXU4Q3prRGVVV0xGNEd3emJz",
+    "source": "디트NEWS24",
+    "publishedAt": "2026-12-13T03:42:24+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만명 돌파···연간 180만명 눈앞&nbsp;&nbsp;디트NEWS24",
+    "collectedAt": "2026-12-13T20:43:46.162678+00:00"
+  },
+  {
+    "id": "e45ee9e180b8d402",
+    "keyword": "카지노 사업",
+    "title": "현지 휴일을 고려해 찾아보는 국내 카지노 산업 현황 운영 안내 - belpostel.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPemZkRVNzcG1ZTzJIMVdfZUlhUVo4NHdydWIwNU90QnFxeTZJV09rWmRhOHR6VVBwRnFHeWtXOVhndUJNZm5aSjlJemVGWTZubEdwQWQ3UmFINFJPUUJIMU9DSzdvZlUyYk9RUU1ObUhPWEp5RmJtZ3NzMjlhbDZ1NGgtWVBnX25zZ21Vd0VxLWRKb0xZbkJYNVdPRmpDeHNCYjhCcFFQZGVGMVdacUNGeUItRTU2MnlqQ2N3dmFsRm5VUmFmOHcwLWVEZldSQQ",
+    "source": "belpostel.com",
+    "publishedAt": "2026-12-13T03:33:17+00:00",
+    "date": "2026-12-13",
+    "snippet": "현지 휴일을 고려해 찾아보는 국내 카지노 산업 현황 운영 안내&nbsp;&nbsp;belpostel.com",
+    "collectedAt": "2026-12-13T20:43:45.667661+00:00"
+  },
+  {
+    "id": "eaa8243bbf850561",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만명 돌파…연간 180만명 ‘눈앞’ - 스포츠동아",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56ZWtLV2lBTUxkeGZwWkdPSVVCeVBmZ1BFOHVtU3ZzUzBMb3dIallFRElTbE04bnBpZXdCX1FxcHVUdHVoX2N4WWctZENRYUtmczlxY2JWRGVSWEZQUHpQb3FZTHAtM1VRaGcxZGtBX3hIQQ",
+    "source": "스포츠동아",
+    "publishedAt": "2026-12-13T03:22:50+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만명 돌파…연간 180만명 ‘눈앞’&nbsp;&nbsp;스포츠동아",
+    "collectedAt": "2026-12-13T20:43:46.164036+00:00"
+  },
+  {
     "id": "20c592a2b55123f5",
     "keyword": "외국인 관광객",
     "title": "외국인 관광객 1인당 1245달러 썼다…관광수지 적자 3분의 1로 - 뉴스1",
@@ -9,6 +405,28 @@
     "date": "2026-12-13",
     "snippet": "외국인 관광객 1인당 1245달러 썼다…관광수지 적자 3분의 1로&nbsp;&nbsp;뉴스1",
     "collectedAt": "2026-12-13T03:41:23.249816+00:00"
+  },
+  {
+    "id": "60c79106892ebad0",
+    "keyword": "외국인 관광객",
+    "title": "경주 외국인 관광객 160만명 돌파… 지난해보다 24% 증가 - 경상투데이",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRS0MzMEVaM0ZzTm5LSkhvMUZLWFluWGtueHA4RDZDSmdkcENZMWoxZVQ0Z2puMk9pd1FrMkpKSFl5SmFOdUVuV2VZaHlOVkVfaUlrSXY1ZlA2dnR0Zm00QWdvYXVwR1k",
+    "source": "경상투데이",
+    "publishedAt": "2026-12-13T02:37:27+00:00",
+    "date": "2026-12-13",
+    "snippet": "경주 외국인 관광객 160만명 돌파… 지난해보다 24% 증가&nbsp;&nbsp;경상투데이",
+    "collectedAt": "2026-12-13T20:43:46.163113+00:00"
+  },
+  {
+    "id": "b79ba142018a1239",
+    "keyword": "외국인 관광객",
+    "title": "서울, 부산 아니다...겨울에도 외국인 관광객 몰려 드는 지역 - 위키트리",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SWWdmQ3pRaW5HZlZDYVBGX1BycDBITFc4M2hDWHY2bnhzbmhzSzNsM3lVTTZxaHNpZDl6VmhONXA5VjdGR2tya0EzcFhKQ3pPRUloMzFR",
+    "source": "위키트리",
+    "publishedAt": "2026-12-13T02:36:00+00:00",
+    "date": "2026-12-13",
+    "snippet": "서울, 부산 아니다...겨울에도 외국인 관광객 몰려 드는 지역&nbsp;&nbsp;위키트리",
+    "collectedAt": "2026-12-13T20:43:46.162752+00:00"
   },
   {
     "id": "4f29ed6ae4b83f9e",
@@ -44,6 +462,17 @@
     "collectedAt": "2026-12-13T03:41:23.249586+00:00"
   },
   {
+    "id": "05ffd4209d0bb30a",
+    "keyword": "외국인 관광객",
+    "title": "천년고도 경주, 한류 열풍…외국인 관광객 올해 160만명…작년보다 24% ↑ - 서울신문",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2TFNYVHdIelZQaUZIWDd2blFoQzdEZjN5Qm9oc0E0M09HVjRlRTFIclBiSjhka0F0cEdNUkpYUFFhRG50Y0VRSkw4ZWpKclVoS09ZRGU4cmVYR3FlblNzWTZqV0hkOV9vM1lndE5IRQ",
+    "source": "서울신문",
+    "publishedAt": "2026-12-13T02:09:43+00:00",
+    "date": "2026-12-13",
+    "snippet": "천년고도 경주, 한류 열풍…외국인 관광객 올해 160만명…작년보다 24% ↑&nbsp;&nbsp;서울신문",
+    "collectedAt": "2026-12-13T20:43:46.163334+00:00"
+  },
+  {
     "id": "2db1ecc02fae2169",
     "keyword": "외국인 관광객",
     "title": "경주 외국인 관광객 11월까지 160만명 돌파…작년 같은 기간보다 24% 늘어 - 경북신문",
@@ -53,6 +482,17 @@
     "date": "2026-12-13",
     "snippet": "경주 외국인 관광객 11월까지 160만명 돌파…작년 같은 기간보다 24% 늘어&nbsp;&nbsp;경북신문",
     "collectedAt": "2026-12-13T03:41:23.248188+00:00"
+  },
+  {
+    "id": "7b9b70407673f32a",
+    "keyword": "외국인 관광객",
+    "title": "APEC 정상회의 효과… 올해 경주 찾는 외국인 관광객 180만명 기대 - 문화일보",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44YXlUempZb00tZF9kMlRjb0dKYjItRlA0UEktSlNFZzFlVm5Tb3NrOGpvM0R1bFNXUnRuMlJEMjRQZ2ZNNlZMX1ZGWE1yWEc5",
+    "source": "문화일보",
+    "publishedAt": "2026-12-13T01:55:23+00:00",
+    "date": "2026-12-13",
+    "snippet": "APEC 정상회의 효과… 올해 경주 찾는 외국인 관광객 180만명 기대&nbsp;&nbsp;문화일보",
+    "collectedAt": "2026-12-13T20:43:46.163185+00:00"
   },
   {
     "id": "c4f30221a99b15bb",
@@ -88,6 +528,17 @@
     "collectedAt": "2026-12-13T03:41:23.248648+00:00"
   },
   {
+    "id": "bc4bf184f78e03c9",
+    "keyword": "외국인 관광객",
+    "title": "올해 경주 찾은 외국인 관광객 160만 돌파…전년 대비 24%↑ - 뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkWHBtOUFIdnNMSkdwLXY5aEFzMkVfaHRaRV9xTlRvY0ZHN0hKZjNCOGRvRS1rdS1SLTBzNmtzQ19UWFItSkNaUENodDAyOTU4UVQwdnBXNF9vYlRXc2tB",
+    "source": "뉴스1",
+    "publishedAt": "2026-12-13T01:34:22+00:00",
+    "date": "2026-12-13",
+    "snippet": "올해 경주 찾은 외국인 관광객 160만 돌파…전년 대비 24%↑&nbsp;&nbsp;뉴스1",
+    "collectedAt": "2026-12-13T20:43:46.163615+00:00"
+  },
+  {
     "id": "297094b26bef4a32",
     "keyword": "외국인 관광객",
     "title": "경주 찾은 외국인 관광객 올해 160만명…작년보다 24% ↑ - 연합뉴스",
@@ -108,5 +559,16 @@
     "date": "2026-12-13",
     "snippet": "경주 찾은 외국인 관광객 올해 160만명…작년보다 24% ↑&nbsp;&nbsp;매일경제 마켓",
     "collectedAt": "2026-12-13T03:41:23.247962+00:00"
+  },
+  {
+    "id": "a7ab0a0ac1396479",
+    "keyword": "외국인 관광객",
+    "title": "“호캉스 일상화·외국인 관광객 증가…내년 호텔 시장 더 성장” [시그널] - 서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KRFNKY3lvcnpiT3lZZ1BFTkpXZmhQc29rWXZTcWJHTGFwVXUyZmVvb1ZfcER0OGx4cnk2MEZRV3BJY3dQekYyMVRjSmZiYS1IVEHSAVNBVV95cUxOV2s2NUxoZjNIUmdzYzdHd2EzNHNvTEdycUUwYW9UY25OUXh3a0M4RVFldndNRGZfclVWUEpDYlptbHlsTTh0d2V0S0o4eldDbkgzYw",
+    "source": "서울경제",
+    "publishedAt": "2026-12-13T00:33:20+00:00",
+    "date": "2026-12-13",
+    "snippet": "“호캉스 일상화·외국인 관광객 증가…내년 호텔 시장 더 성장” [시그널]&nbsp;&nbsp;서울경제",
+    "collectedAt": "2026-12-13T20:43:46.163477+00:00"
   }
 ]
