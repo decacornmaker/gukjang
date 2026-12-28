@@ -1,5 +1,434 @@
 [
   {
+    "id": "eabeb82f26565401",
+    "keyword": "롯데관광개발",
+    "title": "시칠리아·스위스·북유럽까지…롯데관광 유럽 비즈니스 클래스 여행 특별기획전 - 와우투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uNlZhWldkZjZtMVVhTGFNM3hGMzVleEhFUV9GRWVKbDFtM2xSSGpldG11NV9YRHhKenA3U0I1dnFBOFNab3ZYOGNDWG9kZ3BRMXRaM3NR",
+    "source": "와우투데이",
+    "publishedAt": "2026-12-28T15:06:15+00:00",
+    "date": "2026-12-28",
+    "snippet": "시칠리아·스위스·북유럽까지…롯데관광 유럽 비즈니스 클래스 여행 특별기획전&nbsp;&nbsp;와우투데이",
+    "collectedAt": "2026-12-28T15:19:11.828115+00:00"
+  },
+  {
+    "id": "c771d703c5c6a438",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광, 유럽 GRAND 페스타 진행 - 트래블데일리",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxeDBVeUVHTjlSc1dsdGlQUk9PSE83d2dyWlFTX2wyclF4ZmEtWkJES0loQVFKWU9ieEZuM2xqNW5GUDZLOWdYMFhaaUVrakZsaXp2ek9lR19HZFI4QkZtQXpUeTZVSFpsN09Ja0FVckE",
+    "source": "트래블데일리",
+    "publishedAt": "2026-12-28T13:51:55+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광, 유럽 GRAND 페스타 진행&nbsp;&nbsp;트래블데일리",
+    "collectedAt": "2026-12-28T15:19:11.827938+00:00"
+  },
+  {
+    "id": "5a00b472aecd58d8",
+    "keyword": "외국인 관광객",
+    "title": "부산시, `부산최초 777번 관광 특화 시내버스` 신설… 외국인 관광 편의 높인다 - www.pinenews.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByMFgzSlppWG9nUWtMQjhWVm1FSUgzWXlLM2VWOHJ6enBad1N4R0NFQ01PQmh6SXZCcVo4Umt2Zm40SXQ3UGVn",
+    "source": "www.pinenews.co.kr",
+    "publishedAt": "2026-12-28T12:16:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "부산시, `부산최초 777번 관광 특화 시내버스` 신설… 외국인 관광 편의 높인다&nbsp;&nbsp;www.pinenews.co.kr",
+    "collectedAt": "2026-12-28T15:19:12.684832+00:00"
+  },
+  {
+    "id": "818f9f8211e1c16d",
+    "keyword": "외국인 관광객",
+    "title": "몽골, 외국인 관광객 첫 100만 명 돌파…한국인 3위 시장 - 뉴스트래블",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02NTNwcGlRTEx3YkpkVnZxc1d6X2RCS2RYVTRYLWc4eUROb1B2VlluTndjSGV4YWlRVkk5WGlHR3RsYW5ZZW5vUWdJc1RlRnB0S3ZtWU9qU21zZjd5dENSb3BRb1dGUQ",
+    "source": "뉴스트래블",
+    "publishedAt": "2026-12-28T11:43:09+00:00",
+    "date": "2026-12-28",
+    "snippet": "몽골, 외국인 관광객 첫 100만 명 돌파…한국인 3위 시장&nbsp;&nbsp;뉴스트래블",
+    "collectedAt": "2026-12-28T15:19:12.684037+00:00"
+  },
+  {
+    "id": "2881fb69f15171f0",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객에 감동 준 제주 영웅들 - 세계일보",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01eWU1S2tWNUtrSk00aTZrX0RyaUFLQWRlSXVFN3gtZHdOcFB5U1AtY2MxTnNUb3lQaVdhejRpelRnY3IzYUY2NzlrRGdteS1QSTJVck9PWXdsT05xWXBhVTFQQlI0blJ4cXhv",
+    "source": "세계일보",
+    "publishedAt": "2026-12-28T11:40:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "외국인 관광객에 감동 준 제주 영웅들&nbsp;&nbsp;세계일보",
+    "collectedAt": "2026-12-28T15:19:12.683104+00:00"
+  },
+  {
+    "id": "3e0d247b1755aec9",
+    "keyword": "외국인 관광객",
+    "title": "순창장류축제, 도내 최고 등급 올라…대표축제 선정돼 도비 1억 원 확보 - 타파인",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VNWRRUlFQWFAxTlk5U0JacFJHY09fMEZsN2dhYm1XT2NiOXhybGRQM1kxSmZpQ0tMbWJmbm5LRm1ycHBuUGJtOXVxakFGem5XRW56d0FyZmVDcTJZYVE",
+    "source": "타파인",
+    "publishedAt": "2026-12-28T09:31:29+00:00",
+    "date": "2026-12-28",
+    "snippet": "순창장류축제, 도내 최고 등급 올라…대표축제 선정돼 도비 1억 원 확보&nbsp;&nbsp;타파인",
+    "collectedAt": "2026-12-28T15:19:12.685329+00:00"
+  },
+  {
+    "id": "d895b74b48ae03b4",
+    "keyword": "외국인 관광객",
+    "title": "LF 헤지스, 명동 매장 외국인 매출 80%↑…귀국 후까지 마케팅 확대 - 서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wUEFQWlJ3ZkQ2X3loWHE2aFp6SktDb29aWEVWX2NsQjVnRE5qWHRXakZSRkVTSWhXUVRMMnhwNGluckd3ZVJrS21VUldaTzVTeHlJRkE4NGNpRHFqVkxHSzdWejA",
+    "source": "서울경제TV",
+    "publishedAt": "2026-12-28T09:25:01+00:00",
+    "date": "2026-12-28",
+    "snippet": "LF 헤지스, 명동 매장 외국인 매출 80%↑…귀국 후까지 마케팅 확대&nbsp;&nbsp;서울경제TV",
+    "collectedAt": "2026-12-28T15:19:12.684235+00:00"
+  },
+  {
+    "id": "7600bc95f04276ed",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 내년 유럽 여행 ‘얼리버드’ 잡는다 - 이뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14QVdZbzNOZ0JMRnZJcmxYbFZYaXRYUGNZRjFIYkJ4dWlXcGxNUjlYZi0wZTBOb0dRcTNRMHJKTTdVcHpicnpSZ1ZPaFM5bGxpOU5iMkFCVXhKbjJKcEdObDQ3WlJWWmRaYUVMS0pWalrSAXRBVV95cUxOajdxaHhWV3lHVEZRYnpmdnZvXy1rOEJOYThkTkJDemlxaEhXdmVsdHN4WWxjekxrWk9vanJkU1NQVkxpUVg5ZVpFbWhSTkFuR1U5TmEyUk4yalAyUXVJSFJKUDY1RTRWdjdVQm1RWV9Vbzh6Mw",
+    "source": "이뉴스투데이",
+    "publishedAt": "2026-12-28T09:10:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, 내년 유럽 여행 ‘얼리버드’ 잡는다&nbsp;&nbsp;이뉴스투데이",
+    "collectedAt": "2026-12-28T15:19:11.826600+00:00"
+  },
+  {
+    "id": "7ebadc8e8e5df89b",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 유럽 여행 상품 한자리에···최대 90만원 혜택 - 직썰",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kWEV5YnVVdlNod0FTdFA4TzYxeGZ6d09BaTRQSEk2bTczY0UyMi1YYXItM01GUEFFeUhUVVZ5RThwS3NFMVMwLTg5WVAwOUl1bEZXejJwc0Y5QVl5UHZmNG13bS1XUDNx0gFsQVVfeXFMUGY3clZ5ZFVNdUZ3UVA2RGhRRndibWs0cEhfc2o4eGdNVzhFMW5MdW9rY1A3bmhsM1hzdDY3LVp1V2pEVzZZYlNlLXZwS0pNZTM4VjJXNHVXdnRUZk9VTU1GNWhRbVoxbktYb1do",
+    "source": "직썰",
+    "publishedAt": "2026-12-28T08:31:33+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, 유럽 여행 상품 한자리에···최대 90만원 혜택&nbsp;&nbsp;직썰",
+    "collectedAt": "2026-12-28T15:19:11.827151+00:00"
+  },
+  {
+    "id": "9e8484447af92954",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 내년 유럽여행 '미리 찜하세요' - 신아일보",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HcEZqcmNjZmtnamFYUnFHWU5jTnNvcTZjZ3AzVW5VajJmMmlObGFmbVo3NE9nek01QktaaE5KZGVIXzJJakw1eFJwZ2EzZjlBMEY2TmhwenRTX3hVZjROR3FFUWJ1ZzVXejBOa0xVTkE",
+    "source": "신아일보",
+    "publishedAt": "2026-12-28T08:05:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, 내년 유럽여행 '미리 찜하세요'&nbsp;&nbsp;신아일보",
+    "collectedAt": "2026-12-28T15:19:11.826706+00:00"
+  },
+  {
+    "id": "3fce84e42346111f",
+    "keyword": "외국인 관광객",
+    "title": "LF 헤지스, 명동점 외국인 매출 80% 증가…글로벌 고객 유치 강화 - FETV",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfVzhnX3BGallNN2JzcklqRFlEcVhrSjViWDJmTGRuYm55RGFNOXg1bGUzSnhsTjh3TTRSY05tRHVXTkFnaGlHWVB3WFFNVkg0SEcydXdkVVZnMXIxRjFadUFKaEtfUDU2",
+    "source": "FETV",
+    "publishedAt": "2026-12-28T07:38:17+00:00",
+    "date": "2026-12-28",
+    "snippet": "LF 헤지스, 명동점 외국인 매출 80% 증가…글로벌 고객 유치 강화&nbsp;&nbsp;FETV",
+    "collectedAt": "2026-12-28T15:19:12.685419+00:00"
+  },
+  {
+    "id": "62cbdd2e3fc7aea1",
+    "keyword": "외국인 관광객",
+    "title": "경북도, 관광정책 전환… 방문객 유치 넘어 ‘하루 더 머무는 관광’으로 - 매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZTi1SV1VQMWNlX0FkZTRjbkRrSXE5RXp4cHZjSHNweHBUWnRXYmpDZExCR1QyYVFmckxuWV8zTlFyNTZwTnZHRXZKcmE1a1dvbEVhVHVzdWRBeG9zUzh5OEVYTXg",
+    "source": "매일일보",
+    "publishedAt": "2026-12-28T07:35:13+00:00",
+    "date": "2026-12-28",
+    "snippet": "경북도, 관광정책 전환… 방문객 유치 넘어 ‘하루 더 머무는 관광’으로&nbsp;&nbsp;매일일보",
+    "collectedAt": "2026-12-28T15:19:12.684428+00:00"
+  },
+  {
+    "id": "401f35ec53b2c76a",
+    "keyword": "외국인 관광객",
+    "title": "경북 외국인 관광객 10월까지 535만 명…내년엔 고택 숙박 확대 - 경북일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mM3ZmaVhNVWNFQlhWTi1lblo0d2kzSmdTYk44eGNIS3pSV1VLOEU2S3JBaGxSTFVDNDNyMXJremxjNHZDM3Vvb3lxTnVCQTM2XzAzdGZ0REJUUHJjVUZPZFNvNmtMQWgyU1IyTi1TSQ",
+    "source": "경북일보",
+    "publishedAt": "2026-12-28T07:32:01+00:00",
+    "date": "2026-12-28",
+    "snippet": "경북 외국인 관광객 10월까지 535만 명…내년엔 고택 숙박 확대&nbsp;&nbsp;경북일보",
+    "collectedAt": "2026-12-28T15:19:12.683815+00:00"
+  },
+  {
+    "id": "804625b3e5a872b5",
+    "keyword": "카지노 사업",
+    "title": "일본의 차세대 복합 리조트가 한국 카지노 산업에 미치는 영향: 정책 및 경제 분석 - Outlook India",
+    "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOaXN4aTdEV2FNb3RwM3FfXzhZenJYaG9RUWQwVS1rWVJOWUxpbE01M1VqYWFPR054cms4OXBtR1FaUUVELWZLREVENmJYS3drRE1JOE5IRFptM3VtSkVfZWtnTnI0WXBveVh2TlBqZ2xiMHg1b2pFQVQzM2tHdDlHcWdrMXJzUW9RZ0JPYmR0MHlhLWNHU015VHdNRUR5QkdxUGtmSk9oMFlOT2RwLTc0c3ROMWpDSG9qcU5qcEE2a29NVHFuVzV2MUZCVlc1WXJkZTkxbDRlcnNiZVhqT2dkSUEwMklJeWFfbFRjSV9CODJJQUNWRUlEaGNVNWpKWlJhQVAwalBWUTJITnF2aEFYQ1I5NzRGR0QtUzFxalRfb3diRlg4NmlFLVg4bV9XYVFYemVhX2w5a1pSR20xUTRIVnA0ejNYYXRmWUgzUU1Xc2tlZzRieDhhQm9YLXgzWGdMZk5CX1NxYzhWT3lTdjAyQTZFbjREMW00R09PeWIwT0RoQ2RlU3J1QU1pVGtzRllmRnl2RjRMbkFDREUzRDBqc3dZYVFnM1NfY0RjRHBEalRrSno1WHpFQlNHWV9aZlVaM01Sd2FFbWRsZUx0aHpkVVVpaFo2eHhVNjNyZjI2VFh2Ukk1WXc",
+    "source": "Outlook India",
+    "publishedAt": "2026-12-28T07:29:41+00:00",
+    "date": "2026-12-28",
+    "snippet": "일본의 차세대 복합 리조트가 한국 카지노 산업에 미치는 영향: 정책 및 경제 분석&nbsp;&nbsp;Outlook India",
+    "collectedAt": "2026-12-28T15:19:12.241386+00:00"
+  },
+  {
+    "id": "2cbc65268a77fe6f",
+    "keyword": "롯데관광개발",
+    "title": "“내년엔 유럽 가볼까” 롯데관광개발, 유럽 그랜드 페스타 - 헤럴드경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52WEREQWJobUlfa1dsdlYyOXVmT2prMHd5a1RMWjdWSjR0akczN2hFR3RGMWltVVNzZ0ZudGlEazRORFY2MzRLdy1Dam8zS0lDNlN1Q0Fn",
+    "source": "헤럴드경제",
+    "publishedAt": "2026-12-28T07:27:37+00:00",
+    "date": "2026-12-28",
+    "snippet": "“내년엔 유럽 가볼까” 롯데관광개발, 유럽 그랜드 페스타&nbsp;&nbsp;헤럴드경제",
+    "collectedAt": "2026-12-28T15:19:11.827348+00:00"
+  },
+  {
+    "id": "c9d75e2bbe4fba28",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광, ‘유럽 GRAND 페스타’ 연다…최대 90만원 할인·와인 증정 - 마이데일리",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZ2NaNUZRZkZ1THVxMG9scmJJdUpScXNFZmE5cmNPWnJtQlJ5b2ZwZFFYa2NpdjJwdkowNXBXUEtpenRmQkM3dkhuRUhVdWpXLU9BNF9fUExxRzVoT1U3Tg",
+    "source": "마이데일리",
+    "publishedAt": "2026-12-28T07:07:32+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광, ‘유럽 GRAND 페스타’ 연다…최대 90만원 할인·와인 증정&nbsp;&nbsp;마이데일리",
+    "collectedAt": "2026-12-28T15:19:11.826811+00:00"
+  },
+  {
+    "id": "fc3d347fd988d646",
+    "keyword": "외국인 관광객",
+    "title": "경북도, 외국인 관광객 535만명 유치…2027년 체류형 관광시대 연다 - 이로운넷",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBOTg1OTRIbThxWVpucUZGMjhlck0xbVkwU0hiOGFPUlo2NF9uaHkwSURvOGh2Qk9CREtRSmRzS054eDBXeVRhOWt5dVRrNVR1YldsRWpHaVlWV1NaTENOMGZkNkRoRkk",
+    "source": "이로운넷",
+    "publishedAt": "2026-12-28T07:07:26+00:00",
+    "date": "2026-12-28",
+    "snippet": "경북도, 외국인 관광객 535만명 유치…2027년 체류형 관광시대 연다&nbsp;&nbsp;이로운넷",
+    "collectedAt": "2026-12-28T15:19:12.683626+00:00"
+  },
+  {
+    "id": "68a1903f926d1885",
+    "keyword": "외국인 관광객",
+    "title": "LF 헤지스, 외국인 관광객 여행 동선 공략…글로벌 ‘팬덤’ 공략 - 더퍼블릭",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUnF5REJCM0thRXV4WFlGX2FjdXA1bXZ3VTBmdHB2S0tmUTBHQVE0RFUxRTA1b09uN2VTZkJ5RTNCWm4wbmR1NVltVWxlMXd0MXJ5c2NiQkt3aWxhVkF3eWlXdThwZmNzaGtz0gFvQVVfeXFMTy1abVUwYVFzOVJHXy1iUmNiXy1UY2xXS096Qlc3OWFGVE5yVjdubEZsdmhycUdwRE1ZSDZhV2FWNW1pN3c2OVpNQVl1QUgtZ0xKdEpydlhqM3FOUm9UVXdlcjV1eGRiTGlDd3I1WjdJ",
+    "source": "더퍼블릭",
+    "publishedAt": "2026-12-28T06:55:28+00:00",
+    "date": "2026-12-28",
+    "snippet": "LF 헤지스, 외국인 관광객 여행 동선 공략…글로벌 ‘팬덤’ 공략&nbsp;&nbsp;더퍼블릭",
+    "collectedAt": "2026-12-28T15:19:12.685239+00:00"
+  },
+  {
+    "id": "f7cf72749a1354fa",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 3000만 명 시대, 이제는 지역으로… 수도권·지역 방문 비중 5대 5 도전 - 한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vTUtQeGtvWUs1d0l0ck5BNnhpMHp3VDg0YTRNLWRoRlFiT19lRDI2OUoteEI0TjEyMW1DNndVemg3S3o1T2VDWHdJeTVJSGJUYWhMNDlEZHc5UQ",
+    "source": "한국경제",
+    "publishedAt": "2026-12-28T06:51:14+00:00",
+    "date": "2026-12-28",
+    "snippet": "외국인 관광객 3000만 명 시대, 이제는 지역으로… 수도권·지역 방문 비중 5대 5 도전&nbsp;&nbsp;한국경제",
+    "collectedAt": "2026-12-28T15:19:12.683225+00:00"
+  },
+  {
+    "id": "7bf04efb9e93e388",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 반응 폭발적... 소멸지역에서 찾은 가능성 - OhmyNews",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xbmx4Wm1MWk5MTWVxemQyRVVubXoxUWZnbkx5VW05VkdSaHpVaUhkSVZ0RWFzd3FrTWFWRlhIcGd6MlJULUhacVZhZTdfWlFWdm0tS3k0YWxPTURwZFVxYlhiMHNiWUdTTGs1LUxMYlN1Z3dlaUhv0gF0QVVfeXFMTkc1ODU4Q0EyeWNtWjV2TmM3UThyQTBCZ3B1N09Eb2Vhek1sb2lLNG5acndybjBYYTlUOFF2Zk9NQXlyUGRCQkpDdXF4S2tkN2drd05HU0t0T0lsa2NtNTdQZlZIb0szbHRQQnpaVUh3a2RuYjE",
+    "source": "OhmyNews",
+    "publishedAt": "2026-12-28T06:47:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "외국인 관광객 반응 폭발적... 소멸지역에서 찾은 가능성&nbsp;&nbsp;OhmyNews",
+    "collectedAt": "2026-12-28T15:19:12.683936+00:00"
+  },
+  {
+    "id": "47c340aae4ad0950",
+    "keyword": "외국인 관광객",
+    "title": "부산시, 관광 특화 시내버스 ‘777번’ 신설…외국인 관광객 500만 시대 대비 - 뉴스21 통신",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ncm4yNXROcEc5VDY1ekJjVnp5dThkOGVrVEVYSHJKMEVlN1NqVVdMcVZ5Q05hZXlXM0hXamdrdkF2czRQSDdNQUU2QlJuTXdhd0tkY2Z3",
+    "source": "뉴스21 통신",
+    "publishedAt": "2026-12-28T06:43:24+00:00",
+    "date": "2026-12-28",
+    "snippet": "부산시, 관광 특화 시내버스 ‘777번’ 신설…외국인 관광객 500만 시대 대비&nbsp;&nbsp;뉴스21 통신",
+    "collectedAt": "2026-12-28T15:19:12.683524+00:00"
+  },
+  {
+    "id": "56b13f2bcd30d981",
+    "keyword": "외국인 관광객",
+    "title": "경북 문화관광, 세계유산 등재·외국인 관광객 535만명…2027년 체류형 관광 승부 - www.hidomin.com",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RT1pETUhrdEprMUM4MHBMM3JUcG91ZHhReDFSQXpXeTlRMW1fVmhWVE1xVVpBYzVNc3N6N3NDNzFTOU9aUGpKNTRET21YVEUtRHV1UlNFS1pmeFVNTVFjUDNSUG5KTmM2Vmc",
+    "source": "www.hidomin.com",
+    "publishedAt": "2026-12-28T06:41:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "경북 문화관광, 세계유산 등재·외국인 관광객 535만명…2027년 체류형 관광 승부&nbsp;&nbsp;www.hidomin.com",
+    "collectedAt": "2026-12-28T15:19:12.683721+00:00"
+  },
+  {
+    "id": "41d45b5e7b44a8e9",
+    "keyword": "외국인 관광객",
+    "title": "[포토] K뷰티 체험하는 외국인 관광객 - 전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10eUVpbzR0b2JuR3NUb0ZWaXJSUHIxY2ZNZWZFVGhpRUJvS3hMcW9sQWVlZ0t1T1hLWUkwNTVhNnJzTWQ5bjBHSE5FUWtRUQ",
+    "source": "전자신문",
+    "publishedAt": "2026-12-28T06:39:13+00:00",
+    "date": "2026-12-28",
+    "snippet": "[포토] K뷰티 체험하는 외국인 관광객&nbsp;&nbsp;전자신문",
+    "collectedAt": "2026-12-28T15:19:12.682729+00:00"
+  },
+  {
+    "id": "f414f5f44bfd1698",
+    "keyword": "외국인 관광객",
+    "title": "[포토] 2027 코리아그랜드세일...K-뷰티 체험하는 관광객들 - 전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwRzZGNzNDVlk5TllWeDB2R2FTNXhFZW1xaWhhUWVHOHU2S0ZUUllSN0xQM2RJdlZ6SlFDQ1FreXBqdnctaGowcEk5RVZ5Zw",
+    "source": "전자신문",
+    "publishedAt": "2026-12-28T06:38:22+00:00",
+    "date": "2026-12-28",
+    "snippet": "[포토] 2027 코리아그랜드세일...K-뷰티 체험하는 관광객들&nbsp;&nbsp;전자신문",
+    "collectedAt": "2026-12-28T15:19:12.685132+00:00"
+  },
+  {
+    "id": "9521b1171af054d8",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 유치, 체험단에 뭘 부탁하세요? - 마케팅 - 정보공유 - 아이보스",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01LXM2cVdWUHNfN1RiSm1UTkp4WjJTdnhmbHAzMko2OTF2cHFVRlptNVNwZ0lLZFdjamVHZnhSUXFTMVB6amVLSzZhVHVuMG8",
+    "source": "아이보스",
+    "publishedAt": "2026-12-28T06:30:59+00:00",
+    "date": "2026-12-28",
+    "snippet": "외국인 관광객 유치, 체험단에 뭘 부탁하세요? - 마케팅 - 정보공유&nbsp;&nbsp;아이보스",
+    "collectedAt": "2026-12-28T15:19:12.684333+00:00"
+  },
+  {
+    "id": "3f55b11ebe134e7a",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, ‘유럽 GRAND 페스타’ 진행…최대 90만원 할인 - BBS불교방송",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzZ3lxNmsxV0FFS2tSMmRXdjRzMUIyelFuWFg5Z2RSVmc0MmI0RVFmSnpHSm9vWmtNcU1Od3BaWEd4em5saXFlOEdSdjcwWWFqdUxRZmkwa3p3REt2c2tMb0xlWHRrTFhEOXk4",
+    "source": "BBS불교방송",
+    "publishedAt": "2026-12-28T06:23:15+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, ‘유럽 GRAND 페스타’ 진행…최대 90만원 할인&nbsp;&nbsp;BBS불교방송",
+    "collectedAt": "2026-12-28T15:19:11.826944+00:00"
+  },
+  {
+    "id": "f140749decc66822",
+    "keyword": "외국인 관광객",
+    "title": "LF 헤지스, 방한 관광객 '여행 동선' 공략 - 신아일보",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SVzhITG5pTVBFS0hTWFlQWllTRk9kUU4xMm81ZHpqLURNUmVvamxwZ2hVa0FiWGdGckRCcWx2M1JIVWFVODRKUExMYXRjWE5KMDhnc3FTVUZwZ0h6eGF1cnEwek9WbUlxRkYzdWNXWmU",
+    "source": "신아일보",
+    "publishedAt": "2026-12-28T06:17:18+00:00",
+    "date": "2026-12-28",
+    "snippet": "LF 헤지스, 방한 관광객 '여행 동선' 공략&nbsp;&nbsp;신아일보",
+    "collectedAt": "2026-12-28T15:19:12.684943+00:00"
+  },
+  {
+    "id": "33c3d865e4521fe2",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 유럽 여행 ‘최대 90만원 할인’...비즈니스석 여행권 추첨도 - 비즈월드",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NHNQMVRSVDNQYTNoQnFrQ1JsRHRCS2loclVWMVZ3YUxtdGx6WEJ2alhtZnp4RGw4YVpydWo2YlhoWVliT21BUVRHSEZaWEVXR1ZQeHBPU2pmVW1mQVFBQl9oa1hMTTZiN2c",
+    "source": "비즈월드",
+    "publishedAt": "2026-12-28T06:11:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, 유럽 여행 ‘최대 90만원 할인’...비즈니스석 여행권 추첨도&nbsp;&nbsp;비즈월드",
+    "collectedAt": "2026-12-28T15:19:11.827051+00:00"
+  },
+  {
+    "id": "0ca2beb63a8db87c",
+    "keyword": "롯데관광개발",
+    "title": "\"내년 유럽여행 떠나볼까\" 롯데관광개발, 유럽 그랜드 페스타 진행 - 뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DLWwwSDhSd19Fd29yRFJRVEh0YTZ2SUlsSG5BSTNFUkxCZXRzVkNDcFJaSmNybWp3dXNDQlVXT04xRVhLRnpVZFRPTzFLd0xsdUlicGlJbVpPYzlZcTNkQ9IBeEFVX3lxTE5MQTd3djZQbDNXaXZUY3lzeHFGQ3Qzd3luRENBZEdaQlpNQkNBSWMxMWZZNmIyVG1oeWpIWGtrOTNwQU03Q3pSWHB5Zkh6YWZxdHl3UmNVX3RjYXYtLTFxX2dKVVJZNzVfcF9rN195NGp2WkY4amlJQg",
+    "source": "뉴시스",
+    "publishedAt": "2026-12-28T06:09:12+00:00",
+    "date": "2026-12-28",
+    "snippet": "\"내년 유럽여행 떠나볼까\" 롯데관광개발, 유럽 그랜드 페스타 진행&nbsp;&nbsp;뉴시스",
+    "collectedAt": "2026-12-28T15:19:11.826476+00:00"
+  },
+  {
+    "id": "ab71c0624034e90d",
+    "keyword": "롯데관광개발",
+    "title": "\"내년엔 유럽으로 떠나볼까\"…내달 말까지 '유럽 그랜드 페스타' - 파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqRmkyNXZsS01pb0VuMzBlM1l6Y2Q4NVVsanc1b1BQR05rZlpOeDVRbFpNc0haemVmWC1xMENmSUdyTE5zLXhEblAwRlpNcFlaUlBiZUZIb181UQ",
+    "source": "파이낸셜뉴스",
+    "publishedAt": "2026-12-28T06:08:50+00:00",
+    "date": "2026-12-28",
+    "snippet": "\"내년엔 유럽으로 떠나볼까\"…내달 말까지 '유럽 그랜드 페스타'&nbsp;&nbsp;파이낸셜뉴스",
+    "collectedAt": "2026-12-28T15:19:11.826327+00:00"
+  },
+  {
+    "id": "9d8fb189f097e928",
+    "keyword": "외국인 관광객",
+    "title": "외국인 관광객 535만명 찾은 경북…내년엔 `머무는 관광` 승부수 - 매일신문",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9idkZYTGtPcFhDb256cDM3R0FVRExoTkdJUWR6emhmdHhWajFHTE1TcC11dVRhN0dLZDBSWkE2VG9qa3JXV1VYTWhnZDlGaHRRS1pCZHZ0WXpDaTN6VlFXUThR",
+    "source": "매일신문",
+    "publishedAt": "2026-12-28T06:02:17+00:00",
+    "date": "2026-12-28",
+    "snippet": "외국인 관광객 535만명 찾은 경북…내년엔 `머무는 관광` 승부수&nbsp;&nbsp;매일신문",
+    "collectedAt": "2026-12-28T15:19:12.682999+00:00"
+  },
+  {
+    "id": "0bdf07b984fc7fb6",
+    "keyword": "외국인 관광객",
+    "title": "순창장류축제, 전북도 최고등급 대표축제 선정 - 연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGX0JORnpmdV9QX2N5UkZncnp0MjNYOXQ2bjdGVHVWNWo1WnB4RXl6TWtHWUZQbTNYQ3lybklsZjZOWFMwSEd3bTJFZlR0dXdwUWVDd0FoNzE5OTDSAWBBVV95cUxNeEhjZndVWWRYb2xhVDRsNEFjRUJtNEtXZWVGSEdBSG0yY0VISmZ3NnhoNXM4ZmVET082RUVRcEhOU1N6ZWY1SWhvS3d6N1lVdUM5Wk9UR3N3LVV6MTZoU1A",
+    "source": "연합뉴스",
+    "publishedAt": "2026-12-28T05:41:31+00:00",
+    "date": "2026-12-28",
+    "snippet": "순창장류축제, 전북도 최고등급 대표축제 선정&nbsp;&nbsp;연합뉴스",
+    "collectedAt": "2026-12-28T15:19:12.684533+00:00"
+  },
+  {
+    "id": "df3687d9ef200a89",
+    "keyword": "외국인 관광객",
+    "title": "경북도, 외국인 관광객 증가세 타고 체류형 관광 집중 육성 - 경북신문",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjWGlRLUlmRjBIcjVmakszUHJxTUlvYkVjcm5rWURzUGtzdkFucm52SkFxanFDdndLNVN1VUxCNFlKVGdZWUdJWUpYcy1GRkdCbFVueG1NaTA",
+    "source": "경북신문",
+    "publishedAt": "2026-12-28T05:40:28+00:00",
+    "date": "2026-12-28",
+    "snippet": "경북도, 외국인 관광객 증가세 타고 체류형 관광 집중 육성&nbsp;&nbsp;경북신문",
+    "collectedAt": "2026-12-28T15:19:12.683327+00:00"
+  },
+  {
+    "id": "a3ad08ef812ef407",
+    "keyword": "카지노 사업",
+    "title": "돈 버는 곳 따로, 본사 따로···GKL 부산 이전이 뼈아픈 이유 - 이뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MUVpPbXJuNzR6Vlp1TEpkSlpvbGJDNFpoR2E2MjFnenlZSWZaamg3N0lkMnRiZlpmeW5nV2UzLS1KYzN2UWpjZ3BSa0xYcW9lVDM0Q1hsaEtvTnZ3MkVxMGJLbU9PdDRhNDZDYmVJTHPSAXRBVV95cUxQdnhEZ3VuUGx2eERuNnlPMXl5RUdMa2VHMHl0ejdSanNoT3hBY1BpOEdTU2JwekU2YThaZm9GekVDYnNjLWpmVzdndWlJNHBGLS15OXJkekhKOHIzQk9uUW5STmEyY2pFQlJPUlMxZ1kyaGhaZA",
+    "source": "이뉴스투데이",
+    "publishedAt": "2026-12-28T05:25:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "돈 버는 곳 따로, 본사 따로···GKL 부산 이전이 뼈아픈 이유&nbsp;&nbsp;이뉴스투데이",
+    "collectedAt": "2026-12-28T15:19:12.241228+00:00"
+  },
+  {
+    "id": "0463ab0bc113022d",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발 오너 일가 승계 과정에 등장한 나인앤컴퍼니의 수상한 250억 대여 : 네이버 블로그 - Naver Blog",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2tPZ20xTG5HbG4yUmZfRWZ0eFI2dUN6U2g1U0YyemtyaWQ4b3RVcXFZMFFpOWZ6dGtVVHBsOUxIeVpvT0s2MHczMjM3NUZNOV9MTVgxNmV2MnBxM0tRZDAwUUhPcGpsYWtHakptT2Jna1kyNEdYMWpfVUpaWFhEa1pkOFlMNWRBZmRsMlMycw",
+    "source": "Naver Blog",
+    "publishedAt": "2026-12-28T05:24:23+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발 오너 일가 승계 과정에 등장한 나인앤컴퍼니의 수상한 250억 대여 : 네이버 블로그&nbsp;&nbsp;Naver Blog",
+    "collectedAt": "2026-12-28T15:19:11.827739+00:00"
+  },
+  {
+    "id": "019fffb89101033c",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, ‘유럽 GRAND 페스타’ 진행…2027년 출발 상품 할인 - BBS불교방송",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9maXFEVUdiaFo4SGJHOFNtOVRUWE02YUxCTmxGRl9JR0dIaWk5VDhkenJTNDhkeFZPNk83LU8xdGhNQmR2elF1RktVbXBzdFBOS3hMb1l4WDV6dlo4V0lwS2ZtWVZPdTlrejBr",
+    "source": "BBS불교방송",
+    "publishedAt": "2026-12-28T05:21:20+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, ‘유럽 GRAND 페스타’ 진행…2027년 출발 상품 할인&nbsp;&nbsp;BBS불교방송",
+    "collectedAt": "2026-12-28T15:19:11.827548+00:00"
+  },
+  {
+    "id": "baaefc59eae74b5d",
+    "keyword": "외국인 관광객",
+    "title": "'관광객 경험 확대' LF 헤지스 명동 외국인 매출 80% '쑥' - 파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWLVVFZ2JHN2RhN1QzaV80SHFhYjR6Q2s1YkV3RUNXUXo2dXJ0Y2ZhRUROdE9pVWNmLVZOU3I4YkJNaVl0WGFlZVB1VU1BZzZtNzdFY05OVXdSUQ",
+    "source": "파이낸셜뉴스",
+    "publishedAt": "2026-12-28T05:01:27+00:00",
+    "date": "2026-12-28",
+    "snippet": "'관광객 경험 확대' LF 헤지스 명동 외국인 매출 80% '쑥'&nbsp;&nbsp;파이낸셜뉴스",
+    "collectedAt": "2026-12-28T15:19:12.682856+00:00"
+  },
+  {
+    "id": "87f9c2a7ecd19ed5",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 유럽 여행 대전…프리미엄 상품 최대 90만원 할인 - 스트레이트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nRlBQeWhPbnFGamhpc0J4cTFKcGdleGtKejdDb3RCbVd4WWZFVlFxVUhhdmc1Y2ZRT2RTMkhSQlNMWVFZLVZCekRmX3hSZFRSaFBwYUdFQzBPb2ZhcnhhRGVzdFROTThOeFV4UF9sa0NIZVHSAXdBVV95cUxPLUp2WThSQmNvY0dPVUJuNlNSWjFaTUkydjl3b2V4VFB0Sld2a193WjJ1NEQ5bkhTUk1QYThsT2NNenhjNWQtODd0bEw4ckRIdWFuRmZ1WldkcktNVEpFbnJkNlVxZUhnQnVBTW1tdW5TejFSYmZOMA",
+    "source": "스트레이트뉴스",
+    "publishedAt": "2026-12-28T04:52:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, 유럽 여행 대전…프리미엄 상품 최대 90만원 할인&nbsp;&nbsp;스트레이트뉴스",
+    "collectedAt": "2026-12-28T15:19:11.826202+00:00"
+  },
+  {
+    "id": "4cb2b878375cecbd",
+    "keyword": "외국인 관광객",
+    "title": "헤지스 명동, 관광객 '여행 동선' 공략..외국인 매출 80%↑ - 브레이크뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYklMT1UyMUkxeXJGWGt2ejNwZnFlOVJhUng4TnBBX3RRTVpKcTBDamhMc0xxNFZyZG1qX1RHVjhFdw",
+    "source": "브레이크뉴스",
+    "publishedAt": "2026-12-28T04:09:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "헤지스 명동, 관광객 '여행 동선' 공략..외국인 매출 80%↑&nbsp;&nbsp;브레이크뉴스",
+    "collectedAt": "2026-12-28T15:19:12.684737+00:00"
+  },
+  {
     "id": "d7f50f7b3df89b54",
     "keyword": "롯데관광개발",
     "title": "[잘먹잘살+]웅진·무신사·LG생건 더후·롯데관광개발·다이소몰·KT&G·쿠팡트래플·LF 헤지스 - 비즈니스플러스",
@@ -42,6 +471,28 @@
     "date": "2026-12-28",
     "snippet": "롯데관광개발, 2027년 유럽 여행 상품 확대…프리미엄 노선 구성&nbsp;&nbsp;로이슈",
     "collectedAt": "2026-12-28T04:13:39.168494+00:00"
+  },
+  {
+    "id": "7cc65d9fdb5c22d8",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 2027년 유럽 패키지 기획전 ‘GRAND 페스타’ 가동 - 포인트경제",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NUXpRVTJPN1dfT2k5SG9TS1ctQnBCNU9EMVV3ZGNNeE5lZ1hmM0pueV9QNFJpRDVjQUhnOGZhdTQ4VnktSVdyS25mUGYwelh5NzVEeG9PMmVzQ25pdTViSnhqWC1BUEVUQkE",
+    "source": "포인트경제",
+    "publishedAt": "2026-12-28T03:08:07+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, 2027년 유럽 패키지 기획전 ‘GRAND 페스타’ 가동&nbsp;&nbsp;포인트경제",
+    "collectedAt": "2026-12-28T15:19:11.827248+00:00"
+  },
+  {
+    "id": "ae4ad883931dd539",
+    "keyword": "외국인 관광객",
+    "title": "정부 주도 쇼핑관광 축제에 약국까지…의약품 특수성 고려했나 - 약사공론",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xcnVnRFBKNTNtZGh4eGU1NHl3T3BlSzFhc1JnMkFBVGdVZl8wOEdrT3RHT3F1VDdyWTByODhHbDhBSE11VjRjdFc0elJCWUlOU2F2WkhuMlJKSmpqRXdPQmlTSHM4M09CRVVPQg",
+    "source": "약사공론",
+    "publishedAt": "2026-12-28T03:05:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "정부 주도 쇼핑관광 축제에 약국까지…의약품 특수성 고려했나&nbsp;&nbsp;약사공론",
+    "collectedAt": "2026-12-28T15:19:12.684641+00:00"
   },
   {
     "id": "03f412a69fa80482",
@@ -97,6 +548,17 @@
     "date": "2026-12-28",
     "snippet": "롯데관광개발, 내년 1월까지 '유럽 페스타'…\"최대 90만원 할인\"&nbsp;&nbsp;연합뉴스",
     "collectedAt": "2026-12-28T04:13:39.166567+00:00"
+  },
+  {
+    "id": "041e65eaf86f7a1a",
+    "keyword": "롯데관광개발",
+    "title": "내년 유럽 여행 미리 예약하면 90만원 할인…롯데관광, 유럽 페스타 진행 - 디지틀조선일보",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzAwSXNyYUc4cm92R2hTWmJ3YW1QdjR3X05tay04dGhLVWZRRVQtRUtKdXFGcFpIcFZxYUZDbXptdnVVeXkya29GLVJ3cFg3REVaWXdHTHZGNkVRWC04cFFxeTNfUkNoYndfQzM1Nkl1T2pzVDREb25jR0NBX19LdlRjbmhUZVHSAXtBVV95cUxNRzN5SmxHd3g2NkFDVnhPV1VXR0VLYVhEQ1RPV3BNRHFQeXdFRUk4WFUzaC1aTVQwRG1fYWc2elFsSWpNaGhtZmstWU5RUks4ZkNnTzBRbnhEQTFWSTlaakVTcHI1bDhjbEFnR3lMcEpOMnF3SlhNVEFwWjg",
+    "source": "디지틀조선일보",
+    "publishedAt": "2026-12-28T02:11:39+00:00",
+    "date": "2026-12-28",
+    "snippet": "내년 유럽 여행 미리 예약하면 90만원 할인…롯데관광, 유럽 페스타 진행&nbsp;&nbsp;디지틀조선일보",
+    "collectedAt": "2026-12-28T15:19:11.827834+00:00"
   },
   {
     "id": "dbcbd551feab3f69",
@@ -242,6 +704,17 @@
     "collectedAt": "2026-12-28T04:13:40.093288+00:00"
   },
   {
+    "id": "5e7f86749773fbab",
+    "keyword": "외국인 관광객",
+    "title": "태종대~부산역~광안리~해운대 잇는 777번 버스 신설 - 부산일보",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NMkRaaE1qbFdJN0tQQU9IMG9hYmNzcjdqOGdlN0pienNOd2twSTd4bFZ2MXFMc1lXQXByUzVXTW8waDU1UHY4XzhtdUxhRU9CSUsyLUZ3MTFlemJMVkhtc0ZXNWpPZGNzVF94dnFwTzRqYjRO",
+    "source": "부산일보",
+    "publishedAt": "2026-12-28T00:59:49+00:00",
+    "date": "2026-12-28",
+    "snippet": "태종대~부산역~광안리~해운대 잇는 777번 버스 신설&nbsp;&nbsp;부산일보",
+    "collectedAt": "2026-12-28T15:19:12.685509+00:00"
+  },
+  {
     "id": "b6f4b71e248dd599",
     "keyword": "외국인 관광객",
     "title": "LF 헤지스, 방한 외국인 관광객 대상 고객 경험 전략 강화 - 전자신문",
@@ -319,6 +792,17 @@
     "collectedAt": "2026-12-28T04:13:39.167609+00:00"
   },
   {
+    "id": "783f880b68fdbaf9",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, ‘유럽 GRAND 페스타’…유럽 사전예약 최대 90만원 할인 - 파이낸셜투데이",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PczNoazhxbzBldTRoMVZfYkRBbkZEakw3TjAzNHhxcnNwS1VLSG55SW9XbTFkam1rdFlXRmo2bFV4TlFncHhrT2YwVFY0bTUwY0djRkNNYVBIeWpScnlKdmxtbGg5R1VoZEZv0gFuQVVfeXFMTkdrVUNiNDNBMTd5VEZvRW9XaGVELWNVNjZvdkptcmNuRS1yT2Z4czlEUlp3NmxHYzRuQmxyVlQ3Mk5wMjhYVGdLdTRhZVdfZ0hzSk4zSGJoR0piU2VvVXk4eUtQbWVlUGdVY20ya1E",
+    "source": "파이낸셜투데이",
+    "publishedAt": "2026-12-28T00:39:08+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, ‘유럽 GRAND 페스타’…유럽 사전예약 최대 90만원 할인&nbsp;&nbsp;파이낸셜투데이",
+    "collectedAt": "2026-12-28T15:19:11.827451+00:00"
+  },
+  {
     "id": "78b4ea2fbe8c3a14",
     "keyword": "외국인 관광객",
     "title": "외국인 매출 80% 뛴 헤지스 명동, 관광객을 팬덤으로 키운다 - 패션비즈",
@@ -339,6 +823,17 @@
     "date": "2026-12-28",
     "snippet": "김상균의 LF, 헤지스 명동점 외국인 매출 80% 늘었다...\"글로벌 고객 확대\"&nbsp;&nbsp;팍스경제TV",
     "collectedAt": "2026-12-28T04:13:40.095331+00:00"
+  },
+  {
+    "id": "df1c31b388390368",
+    "keyword": "롯데관광개발",
+    "title": "롯데관광개발, 2027년 유럽 여행시장 선점 나선다…프리미엄 상품 확대 - 메가경제",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zUERqWWdjaUVWelFhaVItZFo4eDkwVUQyWGtPenpLYzhYT01pdkFPU0tpRUdPaVMwcW9CbnlCNzNMc05YYXdqZnNmcmRJekd1bVpUVEFpYWVYdVp3QktuVzY0T3M1bk02SnhoWDFHSWhBd9IBckFVX3lxTE8zUERqWWdjaUVWelFhaVItZFo4eDkwVUQyWGtPenpLYzhYT01pdkFPU0tpRUdPaVMwcW9CbnlCNzNMc05YYXdqZnNmcmRJekd1bVpUVEFpYWVYdVp3QktuVzY0T3M1bk02SnhoWDFHSWhBdw",
+    "source": "메가경제",
+    "publishedAt": "2026-12-28T00:23:52+00:00",
+    "date": "2026-12-28",
+    "snippet": "롯데관광개발, 2027년 유럽 여행시장 선점 나선다…프리미엄 상품 확대&nbsp;&nbsp;메가경제",
+    "collectedAt": "2026-12-28T15:19:11.827640+00:00"
   },
   {
     "id": "3818bd0ab54a8282",
@@ -372,6 +867,17 @@
     "date": "2026-12-28",
     "snippet": "LF 헤지스, 명동 외국인 매출 80% 증가…글로벌 팬덤 확대&nbsp;&nbsp;매일일보",
     "collectedAt": "2026-12-28T04:13:40.093455+00:00"
+  },
+  {
+    "id": "e24dd237ac4c69eb",
+    "keyword": "외국인 관광객",
+    "title": "광복로에 외국인 관광객 홍보센터 운영 - KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Wmp4TE5qUVlNZzJyLWlqOG5IbXVVWnZ1T3pvQXFVU3NNV1UtZlpsZ0o2cWQ4YWk1RnBFWk9aUU8yZEVnU1ZIYUVWNjZrVU5RV2Q1aFBNcVpVSnc",
+    "source": "KBS 뉴스",
+    "publishedAt": "2026-12-28T00:09:00+00:00",
+    "date": "2026-12-28",
+    "snippet": "광복로에 외국인 관광객 홍보센터 운영&nbsp;&nbsp;KBS 뉴스",
+    "collectedAt": "2026-12-28T15:19:12.683425+00:00"
   },
   {
     "id": "f50cb2231b93a481",
